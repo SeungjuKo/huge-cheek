@@ -1,1316 +1,1192 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.6">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>윤리와 사상 심화 형성평가 - 서양 고대 헬레니즘 사상 (v3)</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Noto Sans KR & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Noto Sans KR', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #FDFBF7;
+      background-image:
+        radial-gradient(circle at 12% 14%, rgba(14, 165, 233, 0.08) 0%, transparent 42%),
+        radial-gradient(circle at 88% 82%, rgba(16, 185, 129, 0.09) 0%, transparent 44%),
+        radial-gradient(circle at 82% 16%, rgba(245, 158, 11, 0.07) 0%, transparent 38%);
+      color: #1e293b;
+      font-size: 17px;
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .fade-in {
+      animation: fadeIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .praise-toast {
+      position: fixed;
+      top: 9%;
+      left: 50%;
+      transform: translate(-50%, -18px) scale(0.72);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 1000;
+    }
+    .praise-toast.show {
+      animation: praisePop 1.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+    @keyframes praisePop {
+      0% { opacity: 0; transform: translate(-50%, 10px) scale(0.68); }
+      18% { opacity: 1; transform: translate(-50%, -6px) scale(1.05); }
+      32% { transform: translate(-50%, 0) scale(1); }
+      82% { opacity: 1; transform: translate(-50%, -2px) scale(1); }
+      100% { opacity: 0; transform: translate(-50%, -20px) scale(0.92); }
+    }
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 999;
+    }
+    .custom-scroll::-webkit-scrollbar {
+      width: 8px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
   </style>
 </head>
-<body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="ko"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;윤리와 사상 심화 형성평가 - 서양 고대 헬레니즘 사상 (v3)&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Tailwind CSS CDN --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Google Fonts: Noto Sans KR &amp; Inter --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com" /&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" /&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* 기본 타이포그래피 및 따뜻한 아이보리 에듀테크 배경 */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Noto Sans KR', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>background-color: #FDFBF7;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>background-image:</p>
-<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(circle at 12% 14%, rgba(14, 165, 233, 0.08) 0%, transparent 42%),</p>
-<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(circle at 88% 82%, rgba(16, 185, 129, 0.09) 0%, transparent 44%),</p>
-<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(circle at 82% 16%, rgba(245, 158, 11, 0.07) 0%, transparent 38%);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>color: #1e293b;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>font-size: 17px;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.65;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>min-height: 100vh;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* 부드러운 화면·카드 등장 애니메이션 */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>.fade-in {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>animation: fadeIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>@keyframes fadeIn {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>from { opacity: 0; transform: translateY(10px); }</p>
-<p class="p1"><span class="Apple-converted-space">      </span>to { opacity: 1; transform: translateY(0); }</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* 정답 칭찬 플로팅 배지 애니메이션 */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>.praise-toast {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>top: 9%;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>left: 50%;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>transform: translate(-50%, -18px) scale(0.72);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>z-index: 1000;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>.praise-toast.show {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>animation: praisePop 1.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>@keyframes praisePop {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>0% { opacity: 0; transform: translate(-50%, 10px) scale(0.68); }</p>
-<p class="p1"><span class="Apple-converted-space">      </span>18% { opacity: 1; transform: translate(-50%, -6px) scale(1.05); }</p>
-<p class="p1"><span class="Apple-converted-space">      </span>32% { transform: translate(-50%, 0) scale(1); }</p>
-<p class="p1"><span class="Apple-converted-space">      </span>82% { opacity: 1; transform: translate(-50%, -2px) scale(1); }</p>
-<p class="p1"><span class="Apple-converted-space">      </span>100% { opacity: 0; transform: translate(-50%, -20px) scale(0.92); }</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* 폭죽 파티클 캔버스 */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>#confetti-canvas {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>width: 100vw;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>height: 100vh;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>z-index: 999;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* 복습 노트 커스텀 스크롤바 */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>.custom-scroll::-webkit-scrollbar {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>width: 8px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>.custom-scroll::-webkit-scrollbar-track {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>background: #f1f5f9;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>.custom-scroll::-webkit-scrollbar-thumb {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>background: #cbd5e1;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>.custom-scroll::-webkit-scrollbar-thumb:hover {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>background: #94a3b8;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body class="flex flex-col items-center justify-center p-4 sm:p-6 lg:p-8 antialiased"&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- 폭죽 파티클 캔버스 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;canvas id="confetti-canvas" aria-hidden="true"&gt;&lt;/canvas&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- 정답 칭찬/격려 플로팅 배지 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;div id="praise-toast" class="praise-toast flex items-center gap-3 text-white font-extrabold text-lg sm:text-xl px-7 py-3.5 rounded-full shadow-xl border-4" aria-live="polite"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;span id="praise-emoji"&gt;🎉&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;span id="praise-text"&gt;정확해요!&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- 메인 앱 컨테이너 (태블릿 가로 1024px 이상 및 노트북·PC 최적화: max-width 920px) --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;main class="w-full max-w-[920px] mx-auto relative z-10"&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- ======================================================================</p>
-<p class="p1"><span class="Apple-converted-space">         </span>1. 시작 화면 (Start Screen)</p>
-<p class="p1"><span class="Apple-converted-space">         </span>====================================================================== --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="start-screen" class="bg-white rounded-3xl shadow-xl shadow-slate-200/70 border-2 border-amber-100 p-7 sm:p-10 fade-in"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="text-center mb-7"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="inline-flex items-center gap-2 bg-sky-100 text-sky-700 font-bold text-sm sm:text-base px-4 py-1.5 rounded-full mb-3.5"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>📘 고2 윤리와 사상 · 시험 대비 심화 형성평가 (v3)</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-800 tracking-tight mb-2.5"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>서양 고대 헬레니즘 사상</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/h1&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="text-base sm:text-lg text-slate-600 font-medium"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>Ⅲ-02. 진정한 행복은 어떻게 달성할 수 있는가? &lt;span class="text-slate-400 text-sm sm:text-base"&gt;(완자 90~97쪽 100% 기반)&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- 핵심 학습 범위 카드 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-emerald-50/75 border-2 border-emerald-200 rounded-2xl p-5"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 class="text-lg font-extrabold text-emerald-800 mb-1.5 flex items-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span&gt;🌿&lt;/span&gt; 에피쿠로스학파의 쾌락주의</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="text-[16px] text-slate-700 leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>고통 제거의 소극적 쾌락과 &lt;strong&gt;평정심(ataraxia)&lt;/strong&gt;, 욕구의 3유형, 신·운명·원자론적 죽음관, 우정과 은둔·정의의 삶</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-sky-50/75 border-2 border-sky-200 rounded-2xl p-5"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 class="text-lg font-extrabold text-sky-800 mb-1.5 flex items-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span&gt;🏛️&lt;/span&gt; 스토아학파의 금욕주의</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="text-[16px] text-slate-700 leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>정념 해방의 &lt;strong&gt;부동심(apatheia)&lt;/strong&gt;, 우주적 이성(logos)과 운명 순응, 세네카·에픽테토스·아우렐리우스·키케로의 세계 시민주의</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- 채점 및 오개념 방지 안내 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="bg-amber-50/85 border-2 border-amber-200 rounded-2xl p-5 mb-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 class="text-base sm:text-lg font-extrabold text-amber-900 mb-3 flex items-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;💡&lt;/span&gt; 시험 대비 심화 20문항 · 풀이 및 채점 규칙</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-[15.5px]"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bg-white rounded-xl p-3.5 border border-amber-200/80 flex items-center gap-3"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-2xl"&gt;🎯&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="font-bold text-emerald-700"&gt;첫 시도 정답 5점&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="text-xs sm:text-sm text-slate-500"&gt;실제 시험 실력 핵심 지표&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bg-white rounded-xl p-3.5 border border-amber-200/80 flex items-center gap-3"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-2xl"&gt;🔍&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="font-bold text-amber-700"&gt;재도전 성공 3점&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="text-xs sm:text-sm text-slate-500"&gt;1차 오답 시 맞춤 힌트 제공&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bg-white rounded-xl p-3.5 border border-amber-200/80 flex items-center gap-3"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-2xl"&gt;⚠️&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="font-bold text-rose-600"&gt;오개념 주의 팁&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="text-xs sm:text-sm text-slate-500"&gt;함정 포인트 집중 교정&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="text-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;button id="start-btn" type="button" class="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-sky-500 to-emerald-500 hover:from-sky-600 hover:to-emerald-600 text-white font-extrabold text-xl px-12 py-4 rounded-full shadow-lg shadow-sky-200/80 transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;퀴즈 시작하기&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;➔&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="mt-3 text-sm text-slate-400 font-medium"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>매번 20문항과 4개 선지 순서가 새로 섞입니다 · 단축키: 숫자 &lt;kbd class="px-1.5 py-0.5 bg-slate-100 rounded border border-slate-300 text-slate-600"&gt;1&lt;/kbd&gt;~&lt;kbd class="px-1.5 py-0.5 bg-slate-100 rounded border border-slate-300 text-slate-600"&gt;4&lt;/kbd&gt; 선택, &lt;kbd class="px-1.5 py-0.5 bg-slate-100 rounded border border-slate-300 text-slate-600"&gt;Enter&lt;/kbd&gt; 다음 문항</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- ======================================================================</p>
-<p class="p1"><span class="Apple-converted-space">         </span>2. 퀴즈 진행 화면 (Quiz Screen)</p>
-<p class="p1"><span class="Apple-converted-space">         </span>====================================================================== --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="quiz-screen" class="bg-white rounded-3xl shadow-xl shadow-slate-200/70 border-2 border-slate-100 p-6 sm:p-8 hidden"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- 상단 진행 막대 &amp; 실시간 현황 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="mb-6"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex flex-wrap items-center justify-between gap-2.5 mb-2.5"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="flex flex-wrap items-center gap-2.5"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span id="progress-text" class="text-lg font-extrabold text-sky-700"&gt;1 / 20 문항&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span id="topic-badge" class="bg-sky-50 text-sky-700 border border-sky-200 text-sm font-bold px-3.5 py-1 rounded-full"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>주제 태그</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="flex flex-wrap items-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- 첫 시도 정답 카운트 표시 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 px-3.5 py-1 rounded-full"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="text-xs sm:text-sm font-bold text-emerald-800"&gt;⭐ 첫 시도 정답&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>&lt;span id="live-first-correct" class="text-base font-extrabold text-emerald-600"&gt;0&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- 실시간 점수 표시 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex items-center gap-1.5 bg-amber-50 border border-amber-200 px-3.5 py-1 rounded-full"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="text-xs sm:text-sm font-bold text-amber-800"&gt;점수&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>&lt;span id="live-score" class="text-base font-extrabold text-amber-600"&gt;0점&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 진행률 게이지 바 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="w-full h-3.5 bg-slate-100 rounded-full overflow-hidden shadow-inner" role="progressbar" aria-valuemin="1" aria-valuemax="20" aria-valuenow="1"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div id="progress-bar" class="h-full bg-gradient-to-r from-sky-400 via-sky-500 to-emerald-400 rounded-full transition-all duration-500" style="width: 5%;"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- 문항 영역 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div id="question-area" class="fade-in"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 발문 (20~21px) --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex items-start gap-3 mb-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span id="q-number" class="flex-shrink-0 bg-sky-500 text-white font-extrabold text-sm sm:text-base px-3 py-1 rounded-xl mt-0.5 shadow-sm"&gt;Q1&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 id="question-text" class="text-[20px] sm:text-[21px] font-bold text-slate-800 leading-[1.55]"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>문항이 여기에 표시됩니다.</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 사료 / 제시문 박스 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="passage-wrapper" class="hidden space-y-3 mb-5"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div id="passage-box" class="bg-[#FDFBF7] border-l-4 border-sky-500 border-y border-r border-slate-200 rounded-r-2xl p-4 sm:p-5 text-[16.5px] sm:text-[17px] text-slate-700 leading-[1.65] whitespace-pre-line"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div id="passage-extra-box" class="hidden bg-slate-50 border-2 border-slate-200 rounded-2xl p-4 sm:p-5 text-[16.5px] sm:text-[17px] text-slate-700 leading-[1.65] whitespace-pre-line"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 4지선다 선지 그리드 (태블릿 가로·PC 2열 배치, 선지 16.5px) --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="options-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-3.5"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- 1차 오답 시 맞춤 힌트 카드 (앰버 톤) --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div id="hint-card" class="hidden mt-5 bg-amber-50 border-2 border-amber-300 rounded-2xl p-5 fade-in" aria-live="polite"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex items-start gap-3"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="text-2xl flex-shrink-0 mt-0.5"&gt;💡&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="font-extrabold text-amber-900 text-lg mb-1 flex flex-wrap items-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>&lt;span&gt;한 번 더 생각해 볼까요? (힌트)&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="text-xs sm:text-sm font-bold bg-amber-200/90 text-amber-900 px-2.5 py-0.5 rounded-full"&gt;재도전 1회 · 성공 시 3점&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;p id="hint-text" class="text-[16.5px] text-amber-950 leading-[1.65]"&gt;&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- 최종 판정 &amp; 해설 카드 (오개념 주의 팁 포함) --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div id="feedback-card" class="hidden mt-5 rounded-2xl p-5 sm:p-6 border-2 fade-in" aria-live="polite"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="feedback-title" class="text-lg sm:text-xl font-extrabold mb-3 flex items-center gap-2"&gt;&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 핵심 해설 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="bg-white/90 rounded-xl p-4 border border-slate-200/80 text-[16.5px] text-slate-800 leading-[1.65] mb-3"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="font-extrabold text-sky-700 mr-1.5"&gt;[핵심 해설]&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span id="feedback-explanation"&gt;&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 오개념 방지 포인트 박스 ('⚠️ 오개념 주의!') --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="misconception-box" class="hidden bg-orange-50/95 border-l-4 border-rose-500 border-y border-r border-orange-200 rounded-r-xl p-4 text-[16px] text-rose-950 leading-[1.6]"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="inline-flex items-center gap-1 font-extrabold text-rose-600 mr-1.5"&gt;⚠️ 오개념 주의!&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span id="misconception-text" class="font-medium"&gt;&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex justify-end mt-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;button id="next-btn" type="button" class="inline-flex items-center gap-2 bg-slate-800 hover:bg-sky-600 text-white font-bold text-lg px-8 py-3 rounded-full shadow-md transition-all duration-200 cursor-pointer"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span id="next-btn-text"&gt;다음 문항으로&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span&gt;➔&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- ======================================================================</p>
-<p class="p1"><span class="Apple-converted-space">         </span>3. 최종 결과 화면 (Result Screen)</p>
-<p class="p1"><span class="Apple-converted-space">         </span>====================================================================== --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="result-screen" class="bg-white rounded-3xl shadow-xl shadow-slate-200/70 border-2 border-slate-100 p-7 sm:p-10 hidden"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="text-center pb-7 border-b-2 border-dashed border-slate-200 mb-7"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="result-icon" class="text-6xl mb-2.5"&gt;🏆&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 id="result-title" class="text-2xl sm:text-3xl font-extrabold text-slate-800 mb-2"&gt;형성평가 완료!&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;p id="result-subtitle" class="text-base sm:text-lg text-slate-600 mb-6"&gt;수고하셨습니다! 점수와 실제 실력 지표를 함께 확인해 보세요.&lt;/p&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 핵심 2대 지표 나란히 강조 (총점 + ⭐ 실제 실력 지표: 첫 시도 정답 개수) --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bg-sky-50 border-2 border-sky-300 rounded-2xl p-5 shadow-sm"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-sm sm:text-base font-bold text-sky-800 mb-1"&gt;최종 점수 (100점 만점)&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="res-score" class="text-4xl font-extrabold text-sky-600 mb-1"&gt;0점&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="res-total-correct" class="text-sm font-semibold text-slate-600"&gt;총 맞힌 개수: 0 / 20개&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bg-emerald-50 border-2 border-emerald-400 rounded-2xl p-5 shadow-sm ring-4 ring-emerald-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-sm sm:text-base font-extrabold text-emerald-800 mb-1"&gt;⭐ 실제 실력 지표: 첫 시도 정답 개수&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="res-first-correct" class="text-4xl font-extrabold text-emerald-600 mb-1"&gt;0 / 20&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-sm font-semibold text-emerald-700"&gt;힌트 없이 한 번에 맞힌 문항 수&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 세부 카운트 요약 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid grid-cols-2 gap-4 max-w-md mx-auto"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bg-amber-50 border border-amber-200 rounded-xl py-2.5 px-4 flex items-center justify-between"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-sm font-bold text-amber-900"&gt;🔍 재도전 성공&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span id="res-retry-correct" class="text-lg font-extrabold text-amber-600"&gt;0개&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bg-rose-50 border border-rose-200 rounded-xl py-2.5 px-4 flex items-center justify-between"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-sm font-bold text-rose-800"&gt;❌ 최종 오답&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span id="res-final-wrong" class="text-lg font-extrabold text-rose-600"&gt;0개&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- 재도전 성공 문항이 1개 이상일 때 표시되는 안내 배너 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="retry-warning-banner" class="hidden mt-5 bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 text-left flex items-start gap-3"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="text-2xl flex-shrink-0"&gt;📌&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="text-[15.5px] sm:text-[16px] font-bold text-amber-950 leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>힌트를 보고 맞힌 문항(재도전 성공)은 실제 시험에서 헷갈릴 수 있으니 아래 복습 노트에서 꼭 다시 확인하세요!</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- 오답 &amp; 재도전 복습 노트 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div id="review-section" class="mb-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="flex flex-wrap items-center justify-between gap-3 mb-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3 class="text-xl font-extrabold text-slate-800 flex items-center gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span&gt;📝&lt;/span&gt; 오답 &amp; 재도전 복습 노트</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="flex flex-wrap gap-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button type="button" data-filter="all" class="filter-btn px-4 py-1.5 rounded-full text-sm font-bold bg-slate-800 text-white cursor-pointer transition"&gt;전체 보기&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button type="button" data-filter="wrong" class="filter-btn px-4 py-1.5 rounded-full text-sm font-bold bg-slate-100 text-slate-600 hover:bg-rose-100 hover:text-rose-700 cursor-pointer transition"&gt;최종 오답만&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button type="button" data-filter="retry" class="filter-btn px-4 py-1.5 rounded-full text-sm font-bold bg-slate-100 text-slate-600 hover:bg-amber-100 hover:text-amber-800 cursor-pointer transition"&gt;재도전 성공만&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="review-list" class="space-y-4 max-h-[420px] overflow-y-auto custom-scroll pr-2"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- 다시 풀기 버튼 --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="text-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;button id="retry-btn" type="button" class="inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-emerald-500 to-sky-500 hover:from-emerald-600 hover:to-sky-600 text-white font-extrabold text-xl px-10 sm:px-12 py-4 rounded-full shadow-lg shadow-emerald-200 transition-all duration-200 hover:-translate-y-0.5 cursor-pointer"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;🔄 다시 풀기 (문항·선지 새로 섞기)&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/main&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* ============================================================================</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* 완자 윤리와 사상 90~97쪽 100% 기반 심화 20문항 데이터 (v3 오개념 방지 보강판)</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* ============================================================================</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const QUIZ_DATA = [</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 1,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "헬레니즘 시대 배경",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "헬레니즘 시대에 에피쿠로스학파와 스토아학파가 등장하여 개인의 내면적 행복을 탐구하게 된 시대적 배경으로 가장 적절한 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"도시 국가(폴리스)가 해체되고 거대 제국이 형성되면서 시민 정체성이 붕괴되고 정치적 불안이 지속되었다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"아테네를 중심으로 시민들의 직접적인 정치 참여가 확대되어 공동체적 유대감이 강화되었다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"거대 제국의 안정으로 전쟁이 사라지자 시민들이 감각적 사치와 향락을 추구하게 되었다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"도시 국가의 정치적 권리가 확장되면서 공적 활동을 통한 자아실현이 최우선 과제가 되었다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "헬레니즘 시대는 알렉산드로스 대왕 사후 거대 제국이 형성되며 기존 도시 국가(폴리스)가 해체된 시기입니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "헬레니즘 시대에는 폴리스가 해체되고 거대 제국이 형성되면서 사람들은 시민에서 제국의 신민이 되었고, 계속된 전쟁과 정치적 불안 속에서 개인의 내적 평온과 행복에 관심을 갖게 되었습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "폴리스 시민의 활발한 정치 참여와 공동체적 행복을 중시한 것은 헬레니즘 시대 '이전'의 고대 그리스(아테네 등) 특징입니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 2,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "에피쿠로스학파 · 소극적 쾌락",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 사료를 주장한 사상가가 부정의 대답을 할 질문으로 가장 적절한 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "쾌락이 우리의 목표이자 목적이라고 말할 때의 쾌락은 방탕한 쾌락이나 단순한 향유의 즐거움을 뜻하는 것이 아니다. 이는 몸에 고통이 없고 마음에 괴로움이 없는 상태를 의미한다. — 에피쿠로스, 「메노이케우스에게 보낸 서신」",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"욕구의 성격과 무관하게 최대한 많은 욕구를 충족하는 것이 바람직한가?",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"쾌락은 유일한 선이고 고통은 유일한 악인가?",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"고통을 제거하는 것으로도 충분히 쾌락을 얻을 수 있는가?",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"자연적이면서 동시에 필수적인 욕구만을 절제하며 충족해야 하는가?"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "에피쿠로스는 욕구를 세 가지 유형으로 분별하고, 불필요한 욕망을 줄이는 검소한 삶을 강조했습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "에피쿠로스는 욕구 충족으로 얻는 '적극적 쾌락'이 아니라 고통의 제거로 얻는 '소극적 쾌락'을 추구했습니다. 따라서 욕구의 성격과 무관하게 최대한 많은 욕구를 충족해야 한다는 질문에는 '아니요'라고 답합니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "에피쿠로스가 쾌락주의자라고 해서 '모든 욕구 충족'을 긍정한 것은 아닙니다. 자연적이고 필수적인 욕구만 절제하여 충족해야 합니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 3,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "키레네학파 vs 에피쿠로스학파",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 대화에서 을이 갑의 입장을 비판하며 언급한 '쾌락의 역설'의 의미로 가장 적절한 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "갑: 인간이 확실하게 경험할 수 있는 것은 오직 지금 이 순간의 강렬하고 직접적인 감각적 쾌락입니다.\n을: 충족되지 않더라도 우리를 고통으로 이끌지 않는 욕구는 필수적인 것이 아닙니다. 당신의 관점은 '쾌락의 역설'을 간과한 것입니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"쾌락을 직접적으로 추구할수록 오히려 고통과 불안이 증가하여 참된 쾌락을 얻기 어려워진다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"감각적 쾌락은 강렬할수록 정신적 쾌락보다 더 큰 가치를 지닌다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"더 큰 쾌락을 얻기 위해서는 현재의 큰 고통을 반드시 감수해야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"고통은 그 자체로 선이 되므로 쾌락보다 고통을 직접 추구해야 한다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "갑은 키레네학파, 을은 에피쿠로스학파입니다. 사치나 강한 자극을 좇을수록 어떤 결과가 생기는지 떠올려 보세요.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "쾌락을 반복해 추구할수록 더 강한 자극이 필요해지고 오히려 고통과 불안이 커져 쾌락을 얻기 어려워지는 현상을 '쾌락의 역설'이라고 합니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "육체적·감각적·순간적 쾌락을 최대한 추구하라고 본 것은 에피쿠로스학파 이전의 '키레네학파'입니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 4,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "에피쿠로스학파 · 욕구의 분류",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "에피쿠로스가 구분한 욕구의 세 가지 유형에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "&lt;보기&gt;\nㄱ. 식욕과 수면욕은 자연적이면서 필수적인 욕구에 해당한다.\nㄴ. 성욕은 자연적이지만 필수적이지는 않은 욕구에 해당한다.\nㄷ. 명예욕은 자연적이지도 않고 필수적이지도 않은 욕구에 해당한다.\nㄹ. 필수적이지 않은 욕구는 충족하지 않으면 극심한 육체적 고통을 유발한다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"ㄱ, ㄴ, ㄷ",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"ㄱ, ㄴ",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"ㄴ, ㄷ, ㄹ",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"ㄱ, ㄷ, ㄹ"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "필수적이지 않은 욕구(성욕, 명예욕 등)는 충족하지 않았을 때 고통이 생기는지 여부를 생각해 보세요.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "에피쿠로스는 식욕·수면욕(자연적O·필수적O), 성욕(자연적O·필수적X), 명예욕(자연적X·필수적X)으로 욕구를 구분했습니다. 필수적이지 않은 욕구는 충족하지 않아도 고통이 없으며, 오히려 추구할수록 고통이 커집니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "에피쿠로스는 '자연적이면서 필수적인 육체적 욕구(식욕·수면욕)'는 절제하며 충족해야 한다고 긍정했습니다. 육체적 욕구 전체를 부정한 것이 아닙니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 5,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "에피쿠로스학파 · 아타락시아",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "에피쿠로스가 제시한 이상적 경지인 '평정심(ataraxia)'에 이르기 위한 삶의 태도로 옳지 않은 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"명예와 부를 축적하여 외부의 위협으로부터 자신을 방어해야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"자연적이고 필수적인 욕구를 절제하여 충족하는 검소한 삶을 살아야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"이성과 지혜를 활용하여 신과 죽음, 자연에 대한 잘못된 믿음에서 벗어나야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"다른 사람에게 해를 끼치지 않고 정의를 지키며 친구들과 우정을 나누어야 한다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "명예와 부는 에피쿠로스의 욕구 분류 중 어디에 해당하는지 생각해 보세요.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "에피쿠로스는 사치·명예·부와 같은 비자연적·비필수적 욕망은 충족하려 할수록 더 큰 고통과 불안을 낳으므로 절제해야 한다고 보았습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "에피쿠로스의 '은둔하는 삶'은 타인과의 완전한 단절이 아니라 정치적 야망을 피하고 친구들과 우정을 나누며 정의롭게 사는 것입니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 6,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "에피쿠로스학파 · 신과 죽음",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 사료를 주장한 사상가의 입장으로 옳은 것만을 &lt;보기&gt;에서 고른 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "우리는 살아 있는 동안 죽음을 경험할 수 없고, 죽는 순간에는 더 이상 존재하지 않으므로 죽음은 우리에게 아무것도 아니다. — 에피쿠로스",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passageExtra: "&lt;보기&gt;\nㄱ. 신은 완전하고 행복한 존재이지만 인간의 일에는 관여하지 않는다.\nㄴ. 죽음은 감각의 소멸이므로 우리에게 최고의 선(善)에 해당한다.\nㄷ. 인간의 운명은 정해져 있지 않으므로 운명을 두려워할 필요가 없다.\nㄹ. 죽음에 대한 올바른 인식은 사후 세계의 심판을 대비하게 해 준다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"ㄱ, ㄷ",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"ㄱ, ㄴ",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"ㄴ, ㄷ",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"ㄷ, ㄹ"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "죽음은 고통(악)이 아니지만, 쾌락(선)인지 여부도 꼼꼼히 따져 보세요.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "에피쿠로스에 따르면 신은 완전한 행복을 누려 인간사에 관여하지 않고(ㄱ), 정해진 운명도 없으며(ㄷ), 죽음은 원자의 해체이자 감각의 소멸이므로 두려워할 필요가 없습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "죽음은 감각이 소멸해 고통을 느끼지 않으므로 '악'이 아닐 뿐, '선(쾌락)'에 해당하는 것도 아닙니다! (선도 악도 아님)"</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 7,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "에피쿠로스학파 · 원자론적 죽음관",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 글을 주장한 사상가의 입장으로 가장 적절한 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "우주에는 원자와 공간만이 존재하며, 인간 역시 원자의 결합으로 이루어진 존재이므로, 죽음은 이러한 결합이 해체되는 과정에 불과하다. 따라서 죽음 이후에는 감각이나 의식이 존재하지 않는다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"죽음에 대한 공포는 자연에 대한 이성적 인식에서 비롯된 것이 아니다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"죽음은 원자의 해체로 영혼이 육체에서 자유로워지는 선한 사건이다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"인간은 죽은 뒤에도 고통을 느낄 수 있으므로 사후를 두려워해야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"태어나지 않는 것이 낫거나, 태어난 이상 빨리 죽는 것이 바람직하다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "에피쿠로스는 이성을 통해 자연과 죽음을 올바르게 이해하면 불안을 없앨 수 있다고 보았습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "에피쿠로스는 죽음에 대한 공포를 자연과 죽음에 대한 잘못된 믿음에서 비롯된 비이성적 불안으로 보았습니다. 또한 현자는 빨리 죽기를 바라지 않고 살아 있는 동안 가장 즐겁게 살아가는 사람이라고 보았습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "죽음을 두려워하지 않는다고 해서 '빨리 죽는 것이 좋다'고 보지 않습니다. 에피쿠로스는 살아 있는 동안의 평온하고 즐거운 삶을 중시했습니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 8,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "스토아학파 · 금욕주의와 부동심",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "스토아학파의 윤리 사상에 대한 설명으로 옳지 않은 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"자식에 대한 부모의 사랑이나 인류에 대한 사랑 같은 자연적인 감정까지 모두 부정하였다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"기원전 3세기 초 그리스 아테네의 사상가 제논에 의해 창시되었다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"정념에서 해방되어 어떤 외부 사건에도 동요하지 않는 초연한 상태인 부동심을 추구하였다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"우주의 모든 것은 이성(logos)의 법칙에 따라 움직이므로 자연의 질서에 순응해야 한다고 보았다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "스토아학파가 경계한 것은 '이성의 통제를 벗어난 정념'입니다. 자연적이고 좋은 감정까지 부정했을지 생각해 보세요.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "스토아학파는 정념에 초연하게 대처할 것을 강조했지만, 자식에 대한 사랑이나 인류에 대한 사랑 같은 자연적이고 좋은 감정까지 부정하지는 않았습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "부동심(아파테이아)은 '모든 감정이 사라진 무감정 상태'가 아니라, 이성의 통제를 벗어난 충동(정념)에 휘둘리지 않는 초연한 상태입니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 9,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "스토아학파 · 정념의 의미",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "교사의 질문에 옳게 답변한 학생만을 모두 고른 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "교사: 스토아학파에서는 '정념'을 어떻게 바라보고 있나요?\n• 갑: 이성의 통제에서 벗어난 강한 감정이나 충동으로 간주합니다.\n• 을: 지나친 기쁨 같은 긍정적인 감정은 정념에 속하지 않는다고 봅니다.\n• 병: 부동심에 이르기 위해서는 정념의 속박에서 해방되어야 한다고 봅니다.\n• 정: 부자연스럽고 비이성적인 영혼 안의 움직임이라고 받아들입니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"갑, 병, 정",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"갑, 을, 병",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"갑, 을",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"을, 병, 정"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "스토아학파에서 '지나친 기쁨'은 정념에 해당할까요, 해당하지 않을까요?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "스토아학파는 분노·두려움·슬픔뿐 아니라 '지나친 기쁨'처럼 이성의 통제를 벗어난 긍정적·부정적 감정 모두를 비이성적인 정념으로 보았습니다. 따라서 을의 답변은 틀렸습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "주의! '자식·인류 사랑(자연적 감정)'은 부정하지 않지만, 이성의 통제를 벗어난 '지나친 기쁨' 같은 긍정적 감정은 정념에 속합니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 10,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "스토아학파 · 에픽테토스",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 사료를 주장한 사상가의 입장으로 옳지 않은 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "세상에서 일어나는 일이 자신의 바람대로 이루어지기를 추구하기보다, 실제로 일어나는 일을 있는 그대로 받아들이는 것이 바람직하다. 자유를 원한다면 타인에게 달려 있는 것을 원하거나 회피하지 말아야 한다. — 에픽테토스, 「엥케이리디온」",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"인간은 외부 사건을 자신의 뜻대로 통제함으로써 진정한 행복에 이를 수 있다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"인간은 자신이 통제할 수 있는 내면과 통제할 수 없는 외적 조건을 구분해야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"행복은 외부에서 일어나는 사건 자체가 아니라 그것을 받아들이는 태도에 달려 있다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"자신이 통제할 수 없는 일은 피할 수 없는 운명으로 받아들이고 순응해야 한다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "에픽테토스는 인간을 불안하게 만드는 것이 사건 자체인지, 그 사건에 대한 생각(태도)인지 구분했습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "에픽테토스는 외부 사건을 인간의 힘으로 바꿀 수 없는 운명으로 보았으므로, 외부 사건을 뜻대로 통제하려 하지 말고 자신의 이성적 판단과 태도를 통제해야 한다고 주장했습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "스토아학파에서 통제의 대상은 '외부 사건'이 아니라 '사건에 대한 나의 판단과 의지'입니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 11,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "스토아학파 · 에픽테토스 적용",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 사상가의 입장에서 &lt;문제 상황&gt; 속 A에게 제시할 조언으로 가장 적절한 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "절름발이인 것은 다리에 대해서는 장애가 되지만, 의지에 대해서는 장애가 되지 않는다. 어떤 외적인 조건이 방해가 될 수는 있어도, 그것이 곧 자기 자신에게 방해가 되는 것은 아니다.\n\n&lt;문제 상황&gt; A는 갑작스러운 폭설로 오랫동안 준비해 온 토론 대회가 취소되자 깊은 좌절감과 분노에 빠져 있다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"대회가 취소된 상황이 자신이 통제할 수 없는 자연의 흐름임을 깨닫고 수용하세요.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"분노와 같은 강한 정념을 동력으로 삼아 현실의 장애를 이겨 내세요.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"폭설이라는 외부의 조건을 자신의 뜻대로 변화시켜 행복을 쟁취하세요.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"마음의 평화를 깨뜨리는 분노를 또 다른 강한 감정으로 맞서 억제하세요."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "에픽테토스는 이미 일어난 외적 사건에 대해 어떤 태도를 취하라고 했는지 떠올려 보세요.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "에픽테토스는 폭설로 인한 대회 취소처럼 인간이 통제할 수 없는 외부 사건은 자연의 필연적 질서로 받아들이고, 분노나 좌절에 흔들리지 않는 부동심을 유지하라고 조언할 것입니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "스토아학파는 분노를 '다른 감정'으로 다스리는 것이 아니라 '이성적 판단'으로 극복해야 한다고 봅니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 12,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "스토아학파 · 세네카와 분노",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 사료를 주장한 사상가의 입장으로 가장 적절한 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "분노는 타인을 끌어내려 위험에 빠뜨리려는 성향을 지닌다. 한 번 분노에 휩쓸리면 건전한 상태로 되돌아가기 어렵고, 정념에 권한을 허용하는 순간 이성은 무력해지기 때문이다. — 세네카, 「분노에 관하여」",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"분노는 인간의 이성적 판단력을 흐리게 하므로 처음부터 그 자극을 멀리하고 억제해야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"타인의 잘못을 교정하기 위한 처벌은 분노에 따라 즉각적으로 이루어질수록 효과적이다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"분노는 부당함에 맞서는 자연스러운 이성의 발현이므로 적절히 활용해야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"강한 감정일수록 도덕적 행위를 실천하는 데 더 큰 도움을 준다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "세네카는 처벌을 행할 때 분노와 이성적 판단 중 무엇이 더 효과적이라고 보았는지 생각해 보세요.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "세네카는 분노를 자연의 이성적 질서에 어긋나는 정념으로 보아 처음부터 그 싹을 잘라 억제해야 하며, 처벌할 때에도 분노가 아니라 이성적 판단에 따라야 교정에 효과적이라고 주장했습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "세네카는 분노를 '적절히 조절해서 쓸 수 있는 감정'으로 보지 않고, 이성을 무력화하는 악덕이므로 아예 싹을 잘라야 한다고 보았습니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 13,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "스토아학파 · 아우렐리우스",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 사료를 주장한 사상가가 지지할 입장으로 가장 적절한 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "지적 능력이 모든 인간에게 공통된 것이라면, 인간을 이성적 존재로 만드는 이성도 공통된 것입니다. 그렇다면 무엇을 해야 하고 무엇을 해서는 안 되는지를 규정하는 이성도 모두에게 공통된 것입니다. — 아우렐리우스",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"모든 인간은 공통된 이성을 지닌 평등한 존재이므로 이성에 따라 자연의 질서에 맞게 행동해야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"인간은 공통된 이성을 지니지만 신분과 능력에 따라 본질적으로 평등하다고 볼 수는 없다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"인간은 자연의 질서와 무관하게 자신의 개인적 욕망에 따라 사회적 역할을 거부할 수 있다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"도덕적 행위의 가치는 의무 수행 여부보다 그 행위가 만들어 낸 외적 결과에 따라 평가되어야 한다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "아우렐리우스는 스토아학파의 세계 시민주의와 의무론적 태도를 대표합니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "아우렐리우스는 모든 인간이 동일한 이성을 지닌 평등한 세계 시민이며, 이성에 따라 보편적 자연의 질서를 이해하고 자신의 의무를 다해야 한다고 보았습니다. 스토아학파는 의무를 다한다면 결과에 상관없이 행복할 수 있다고 봅니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "스토아학파의 운명 순응은 무기력한 체념이 아니라, 세계 시민으로서 주어진 사회적·공적 의무를 결과에 연연하지 않고 충실히 수행하는 것입니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 14,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "스토아학파 · 연극 배우의 비유",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 사료를 주장한 사상가의 입장으로 옳은 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "인간은 연출가가 만든 연극의 배우와 같다는 점을 명심해야 한다. 거지나 말 없는 사람과 같은 어떤 역할이 주어지더라도 그것을 충실히 수행하는 것이 자신의 몫이다. 다만 어떤 역할을 맡게 될지는 스스로 선택할 수 있는 것이 아니라 외부의 조건에 의해 결정된다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"인간은 자신에게 주어진 외적 역할을 스스로 선택할 수 없지만, 그 역할을 충실히 수행하는 태도는 통제할 수 있다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"인간은 자신의 역할을 선택할 수 없으므로 삶에 대해 어떠한 이성적 판단도 내릴 수 없다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"인간의 불행의 크기는 역할을 받아들이는 태도가 아니라 마주하는 사건 그 자체에 달려 있다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"궁극적인 행복을 얻기 위해서는 자연의 필연적 질서를 거부하고 이겨 내는 노력을 해야 한다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "연극 배우는 대본(역할)을 바꿀 수는 없지만, 맡은 배역을 어떻게 연기할지는 스스로 결정할 수 있습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "에픽테토스의 연극 배우 비유는 외적 조건(주어진 역할)은 운명으로 받아들이되, 그 안에서 자신의 이성적 판단과 태도를 올바르게 통제하며 의무를 다해야 한다는 스토아학파의 입장을 보여 줍니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "역할을 선택할 수 없다고 해서 '판단력이나 의지까지 없다'는 뜻이 아닙니다. 내면의 의지와 판단은 온전히 자신에게 달려 있습니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 15,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "스토아학파 · 키케로와 세계 시민주의",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 사료를 주장한 사상가의 입장으로 적절한 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "개인의 이익과 공동의 이익은 동일하게 추구되어야 하며, 이를 어길 경우 사회의 결속이 약화된다. 또한 인간은 서로의 존중을 바라는 존재이므로 공동선은 자연의 질서에 부합하며, 모든 인간은 타인을 해치지 말라는 자연법에 구속된다. — 키케로, 「의무론」",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passageExtra: "&lt;보기&gt;\nㄱ. 모든 인간은 동일한 자연에 속하고 동일한 이성을 지닌 존재이다.\nㄴ. 인류애를 바탕으로 보편적 자연법에 따라 인류의 공동선을 실현해야 한다.\nㄷ. 정치적 활동은 마음의 불안을 낳으므로 가급적 회피하는 것이 바람직하다.\nㄹ. 민족과 국가의 경계를 넘어 전 인류를 하나의 공동체로 이해해야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"ㄱ, ㄴ, ㄹ",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"ㄱ, ㄴ",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"ㄴ, ㄷ, ㄹ",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"ㄱ, ㄷ, ㄹ"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "키케로는 스토아학파의 세계 시민주의와 자연법 사상을 계승했습니다. 정치 활동을 회피하라고 본 학파가 어디인지 구분하세요.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "키케로(스토아학파)는 모든 인간이 동일한 이성을 지닌 세계 시민으로서 보편적 자연법에 따라 공동선을 실현해야 한다고 보았습니다. ㄷ은 에피쿠로스학파의 입장입니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "에피쿠로스학파는 정치 활동을 피하라고 했지만, 스토아학파는 세계 시민으로서 공동선을 실현하는 정치·공적 의무 참여를 강조했습니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 16,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "두 학파 비교 · 이성의 역할",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "에피쿠로스학파와 스토아학파가 공통적으로 강조하는 '이성'에 대한 설명으로 가장 적절한 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"에피쿠로스학파는 욕구 분별과 자연 이해의 수단으로, 스토아학파는 우주 만물을 이끄는 보편적 원리로 이성을 중시하였다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"두 학파 모두 이성을 우주 만물의 생성과 변화를 이끄는 신적·필연적 법칙으로 동일하게 규정하였다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"에피쿠로스학파는 감각적 쾌락만 중시하여 이성의 역할을 부정하였고, 스토아학파만 이성을 강조하였다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"두 학파 모두 이성을 통해 정해진 운명을 거스르고 새로운 운명을 개척해야 한다고 보았다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "두 학파 모두 '이성'을 중시하지만, 각 학파에서 이성이 맡는 구체적인 의미와 역할이 다릅니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "에피쿠로스학파는 욕구를 분별하고 신·죽음·자연을 올바르게 이해하기 위해 이성이 필요하다고 보았고, 스토아학파는 우주를 지배하는 원리이자 모든 존재의 본질로서의 이성(logos)을 따르는 삶을 강조했습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "두 학파가 공통으로 '이성'을 강조한다고 해서 이성의 의미가 똑같은 것은 아닙니다! (욕구 분별·자연 이해 vs 우주 보편 원리)"</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 17,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "두 학파 비교 · 벤다이어그램",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 갑, 을 사상가의 입장을 비교할 때, 두 사상가의 공통 입장(B)에 해당하는 진술로 가장 적절한 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "갑: 쾌락은 방탕한 즐거움이 아니라, 몸에 고통이 없고 마음에 괴로움이 없는 상태를 의미한다.\n을: 감정의 동요를 억제하고 상황을 담담히 수용할 때, 인간은 흔들림 없는 마음의 상태에 이를 수 있다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"이성에 따르는 올바른 사고를 통해 마음의 불안에서 벗어난 평온한 삶을 추구해야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"어떠한 욕망에도 흔들리지 않도록 모든 자연적 욕구 충족을 중단해야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"인간은 운명이 정해져 있음을 깨닫고 자연의 필연적 질서에 순응해야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"신은 인간사에 관여하지 않으며 죽음은 원자의 해체이므로 두려워할 필요가 없다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "갑은 에피쿠로스, 을은 스토아학파(에픽테토스)입니다. 두 학파가 모두 동의할 수 있는 핵심 목표와 수단을 찾으세요.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "에피쿠로스학파와 스토아학파는 모두 각자의 의미에서 이성에 따르는 올바른 사고를 중시하며, 마음의 불안에서 벗어난 평온한 삶(행복)을 추구한다는 공통점이 있습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "에피쿠로스는 '운명이 정해져 있지 않다'고 보았고, 스토아학파는 '운명이 이성의 질서에 따라 정해져 있다'고 보았으므로 운명관이 정반대입니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 18,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "두 학파 비교 · 정치 활동과 공동체",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 (가), (나) 학파가 정치 활동과 공동체를 바라보는 입장에 대한 설명으로 옳은 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "(가) 정치적 야망을 통해 명예를 추구하는 삶은 좌절과 다툼, 분노를 낳을 뿐이다. 친구들과 평화로운 삶을 추구하는 것이 바람직하다.\n(나) 인간은 더 큰 공동체인 세계의 시민이다. 손과 발이 서로 해치지 않듯 인간도 서로를 존중함으로써 전체의 이익에 기여해야 한다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"(가)는 정치적 활동을 가급적 회피하고 우정을 나누는 삶을, (나)는 세계 시민으로서 공동선을 실현하는 공적 참여를 강조한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"(가)는 타인과의 모든 인간관계를 단절하는 고립을, (나)는 자신과 가까운 가족의 이익만 우선하는 삶을 강조한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"(가)와 (나) 모두 공동체의 안녕을 위해 적극적인 정치 활동에 참여해야 한다고 본다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"(가)는 자연법에 따른 인류 공동선 실현을, (나)는 검소한 자족과 은둔의 삶을 강조한다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "(가)는 에피쿠로스학파, (나)는 스토아학파입니다. 두 학파의 사회 참여 태도를 정확히 대조해 보세요.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "에피쿠로스학파((가))는 명예를 좇는 정치 활동을 피하고 친구들과 우정을 나누며 은둔하는 삶을, 스토아학파((나))는 모든 인간이 세계 시민임을 자각하고 자연법에 따라 공동선을 실현하는 정치·공적 활동 참여를 강조합니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "(가)는 정치 참여를 피할 뿐 친구와의 우정과 정의(타인에게 해를 끼치지 않음)는 중시하며, (나)는 가까운 사람만이 아니라 '전 인류'의 공동선을 추구합니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 19,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "두 학파 비교 · 자족과 운명",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 (가), (나) 사상가의 입장으로 옳지 않은 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "(가) 우리는 자족을 큰 선으로 여긴다. 이는 많은 것을 가지지 못하더라도 적은 것으로 만족하기 위함이며, 공허한 욕망에서 오는 쾌락은 얻기 어렵기 때문이다.\n(나) 우주의 질서를 의미하는 이성의 법칙은 인간에게 맞지 않게 일어날 수 없다. 그러므로 자신의 운명에 불만을 가질 이유가 없다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"(가)와 (나) 모두 개인의 행복을 위해 자연의 질서를 극복하고 바꾸어야 한다고 본다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"(가)는 본성적이고 필수적인 욕망에서 오는 쾌락은 쉽게 얻을 수 있다고 본다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"(나)는 인간에게 일어나는 일도 인간의 본성에 맞는 보편적 질서에 따른 것이라고 본다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"(가)는 평정심을, (나)는 부동심을 이상적인 마음의 상태로 추구한다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "헬레니즘의 두 학파가 자연과 세계를 대하는 태도가 '극복·정복'인지 '올바른 이해·순응'인지 생각해 보세요.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "에피쿠로스학파((가))는 자연에 대한 올바른 인식을 통해 불안을 없애고자 했고, 스토아학파((나))는 자연의 이성적 질서와 운명에 순응할 것을 강조했습니다. 두 학파 모두 자연의 질서를 이겨 내고 바꾸려 하지 않았습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "에피쿠로스학파의 '평정심(ataraxia)'과 스토아학파의 '부동심(apatheia)' 용어를 서로 바꾸어 출제하는 함정에 주의하세요!"</p>
-<p class="p1"><span class="Apple-converted-space">      </span>},</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{</p>
-<p class="p1"><span class="Apple-converted-space">        </span>id: 20,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: "고난도 비교 · 아리스토텔레스 vs 에픽테토스",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: "다음 갑, 을 사상가의 입장에서 갑이 을에게 제기할 수 있는 비판으로 가장 적절한 것은?",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: "갑: 절제는 품성적 덕으로서 지나침과 부족에 의해 훼손되며, 중용을 통해 유지된다. 절제 있는 사람은 올바른 이성이 규정하는 바에 따라 즐거움을 적절히 추구하는 사람이다.\n을: 세상에서 일어나는 일이 자신이 바라는 대로 이루어지기를 기대하기보다, 실제로 일어나는 일을 있는 그대로 받아들이는 것이 바람직하다. 우리는 신과 인간에게 공통된 이성에 따라 행위할 때 두려움이나 해로움에서 벗어날 수 있다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>options: [</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"이성에 따른 삶에서도 상황에 따라 두려움과 같은 감정이 적절히 필요할 수 있음을 간과한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"개인의 참된 행복은 이성에 따르는 삶을 통해 실현될 수 있음을 간과한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"인간은 공동체에 소속된 구성원으로서 공공의 이익을 위해 노력해야 함을 간과한다.",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>"진정한 선이란 초월적 공간이 아니라 현실 세계 속에서 실현되어야 함을 간과한다."</p>
-<p class="p1"><span class="Apple-converted-space">        </span>],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>answerIndex: 0,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hint: "갑은 아리스토텔레스(중용), 을은 에픽테토스(스토아학파)입니다. 두 사상가가 '감정(두려움 등)'을 대하는 태도 차이에 주목하세요.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: "아리스토텔레스는 감정을 완전히 제거하는 것이 아니라 이성에 따라 감정을 적절하게 조절(중용)하는 것을 덕으로 보았습니다. 반면 에픽테토스(스토아학파)는 두려움 등 온갖 정념의 속박에서 벗어날 것을 강조했으므로, 아리스토텔레스는 이성에 따른 삶에서도 상황에 따라 두려움의 감정이 필요할 수 있음을 간과한다고 비판할 수 있습니다.",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: "아리스토텔레스와 스토아학파 모두 '이성에 따른 삶', '공동체적 공공선 추구', '현실 속 행복 실현'에는 동의하므로, 핵심 차이는 '감정의 적절한 조절(중용) vs 정념에서의 해방(금욕)'입니다."</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* 정답 칭찬 / 재도전 격려 배지 목록 */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const FIRST_TRY_PRAISES = [</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{ emoji: "🎉", text: "정확해요! 한 번에 맞혔어요! (+5점)" },</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{ emoji: "✨", text: "완벽한 이해! 함정을 잘 피했어요! (+5점)" },</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{ emoji: "💯", text: "최고예요! 시험 준비 탄탄하네요! (+5점)" }</p>
-<p class="p1"><span class="Apple-converted-space">    </span>];</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const RETRY_PRAISES = [</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{ emoji: "👏", text: "끝까지 고민해서 맞혔어요! (+3점)" },</p>
-<p class="p1"><span class="Apple-converted-space">      </span>{ emoji: "🌟", text: "힌트를 잘 활용했어요! 멋져요! (+3점)" }</p>
-<p class="p1"><span class="Apple-converted-space">    </span>];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* 앱 상태 변수 */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let activeQuestions = [];</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let currentIdx = 0;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let totalScore = 0;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let firstTryCorrectCount = 0;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let retryCorrectCount = 0;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let finalWrongCount = 0;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let currentAttempts = 0; // 0: 첫 시도 전, 1: 1차 오답 후 재도전 대기</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let firstWrongOptionIdx = null;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let isQuestionFinished = false;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let reviewRecords = []; // { status: 'retry' | 'wrong', tag, question, passage, passageExtra, myWrongAnswers, correctAnswer, explanation, misconceptionTip }</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* DOM 요소 캐싱 */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const startScreen = document.getElementById("start-screen");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const quizScreen = document.getElementById("quiz-screen");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const resultScreen = document.getElementById("result-screen");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>const startBtn = document.getElementById("start-btn");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const nextBtn = document.getElementById("next-btn");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const nextBtnText = document.getElementById("next-btn-text");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const retryBtn = document.getElementById("retry-btn");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>const progressText = document.getElementById("progress-text");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const progressBar = document.getElementById("progress-bar");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const progressContainer = document.querySelector('[role="progressbar"]');</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const topicBadge = document.getElementById("topic-badge");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const liveScore = document.getElementById("live-score");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const liveFirstCorrect = document.getElementById("live-first-correct");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>const questionArea = document.getElementById("question-area");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const qNumber = document.getElementById("q-number");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const questionText = document.getElementById("question-text");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const passageWrapper = document.getElementById("passage-wrapper");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const passageBox = document.getElementById("passage-box");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const passageExtraBox = document.getElementById("passage-extra-box");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const optionsGrid = document.getElementById("options-grid");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>const hintCard = document.getElementById("hint-card");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const hintText = document.getElementById("hint-text");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>const feedbackCard = document.getElementById("feedback-card");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const feedbackTitle = document.getElementById("feedback-title");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const feedbackExplanation = document.getElementById("feedback-explanation");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const misconceptionBox = document.getElementById("misconception-box");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const misconceptionText = document.getElementById("misconception-text");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>const praiseToast = document.getElementById("praise-toast");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const praiseEmoji = document.getElementById("praise-emoji");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const praiseText = document.getElementById("praise-text");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>const resultIcon = document.getElementById("result-icon");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const resultTitle = document.getElementById("result-title");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const resultSubtitle = document.getElementById("result-subtitle");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const resScore = document.getElementById("res-score");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const resTotalCorrect = document.getElementById("res-total-correct");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const resFirstCorrect = document.getElementById("res-first-correct");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const resRetryCorrect = document.getElementById("res-retry-correct");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const resFinalWrong = document.getElementById("res-final-wrong");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const retryWarningBanner = document.getElementById("retry-warning-banner");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const reviewSection = document.getElementById("review-section");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const reviewList = document.getElementById("review-list");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const filterButtons = document.querySelectorAll(".filter-btn");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* Fisher-Yates 무작위 셔플 유틸리티</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function shuffleArray(arr) {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const copy = [...arr];</p>
-<p class="p1"><span class="Apple-converted-space">      </span>for (let i = copy.length - 1; i &gt; 0; i--) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const j = Math.floor(Math.random() * (i + 1));</p>
-<p class="p1"><span class="Apple-converted-space">        </span>[copy[i], copy[j]] = [copy[j], copy[i]];</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p1"><span class="Apple-converted-space">      </span>return copy;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* 문항 순서와 각 문항의 4지선다 보기 순서를 모두 무작위로 섞어 초기화</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function initQuizData() {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>activeQuestions = shuffleArray(QUIZ_DATA).map((q) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const correctText = q.options[q.answerIndex];</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const shuffledOptions = shuffleArray(q.options);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const newAnswerIndex = shuffledOptions.indexOf(correctText);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>return {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>...q,</p>
-<p class="p1"><span class="Apple-converted-space">          </span>options: shuffledOptions,</p>
-<p class="p1"><span class="Apple-converted-space">          </span>answerIndex: newAnswerIndex</p>
-<p class="p1"><span class="Apple-converted-space">        </span>};</p>
-<p class="p1"><span class="Apple-converted-space">      </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>currentIdx = 0;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>totalScore = 0;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>firstTryCorrectCount = 0;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>retryCorrectCount = 0;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>finalWrongCount = 0;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>reviewRecords = [];</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* 퀴즈 시작 / 다시 풀기 실행</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function startQuiz() {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>initQuizData();</p>
-<p class="p1"><span class="Apple-converted-space">      </span>startScreen.classList.add("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>resultScreen.classList.add("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>quizScreen.classList.remove("hidden");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>liveScore.textContent = "0점";</p>
-<p class="p1"><span class="Apple-converted-space">      </span>liveFirstCorrect.textContent = "0";</p>
-<p class="p1"><span class="Apple-converted-space">      </span>renderQuestion();</p>
-<p class="p1"><span class="Apple-converted-space">      </span>window.scrollTo({ top: 0, behavior: "smooth" });</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* 현재 문항 렌더링</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function renderQuestion() {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>currentAttempts = 0;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>firstWrongOptionIdx = null;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>isQuestionFinished = false;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>const q = activeQuestions[currentIdx];</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const step = currentIdx + 1;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const total = activeQuestions.length;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>// 상단 진행 막대 갱신</p>
-<p class="p1"><span class="Apple-converted-space">      </span>progressText.textContent = `${step} / ${total} 문항`;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>progressBar.style.width = `${(step / total) * 100}%`;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>progressContainer.setAttribute("aria-valuenow", step);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>topicBadge.textContent = q.tag;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>// 문항 전환 애니메이션 재실행</p>
-<p class="p1"><span class="Apple-converted-space">      </span>questionArea.classList.remove("fade-in");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>void questionArea.offsetWidth;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>questionArea.classList.add("fade-in");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>qNumber.textContent = `Q${step}`;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>questionText.textContent = q.question;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>// 사료(passage) 및 추가 &lt;보기&gt;(passageExtra) 렌더링</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const hasPassage = Boolean(q.passage &amp;&amp; q.passage.trim());</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const hasExtra = Boolean(q.passageExtra &amp;&amp; q.passageExtra.trim());</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (hasPassage || hasExtra) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passageWrapper.classList.remove("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>if (hasPassage) {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>passageBox.textContent = q.passage;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>passageBox.classList.remove("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>passageBox.classList.add("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>if (hasExtra) {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>passageExtraBox.textContent = q.passageExtra;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>passageExtraBox.classList.remove("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>passageExtraBox.classList.add("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passageWrapper.classList.add("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>// 4지선다 버튼 생성</p>
-<p class="p1"><span class="Apple-converted-space">      </span>optionsGrid.innerHTML = "";</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const labels = ["1", "2", "3", "4"];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>q.options.forEach((optText, idx) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const btn = document.createElement("button");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>btn.type = "button";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>btn.dataset.index = idx;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>btn.className = "option-btn group flex items-start gap-3 w-full text-left bg-white hover:bg-sky-50 border-2 border-slate-200 hover:border-sky-400 rounded-2xl p-4 sm:p-4.5 text-[16.5px] font-medium text-slate-800 transition-all duration-150 cursor-pointer shadow-sm";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>btn.innerHTML = `</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="opt-badge flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-slate-100 group-hover:bg-sky-500 group-hover:text-white text-slate-600 font-bold text-sm sm:text-base flex items-center justify-center transition-colors mt-0.5"&gt;${labels[idx]}&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="leading-[1.6] pt-0.5"&gt;${optText}&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>`;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>btn.addEventListener("click", () =&gt; handleSelect(idx));</p>
-<p class="p1"><span class="Apple-converted-space">        </span>optionsGrid.appendChild(btn);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>// 힌트 및 피드백 숨김 초기화</p>
-<p class="p1"><span class="Apple-converted-space">      </span>hintCard.classList.add("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>feedbackCard.classList.add("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>feedbackCard.className = "hidden mt-5 rounded-2xl p-5 sm:p-6 border-2 fade-in";</p>
-<p class="p1"><span class="Apple-converted-space">      </span>misconceptionBox.classList.add("hidden");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>nextBtnText.textContent = step === total ? "최종 결과 확인하기" : "다음 문항으로";</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* 선지 선택 이벤트 핸들러 (1차 오답 시 힌트 + 1회 재도전 로직)</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function handleSelect(selectedIdx) {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (isQuestionFinished) return;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (currentAttempts === 1 &amp;&amp; selectedIdx === firstWrongOptionIdx) return;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>const q = activeQuestions[currentIdx];</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const buttons = optionsGrid.querySelectorAll(".option-btn");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const chosenBtn = buttons[selectedIdx];</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const isCorrect = selectedIdx === q.answerIndex;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>// Case 1: 정답 선택 (첫 시도 정답 5점 / 재도전 성공 3점)</p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (isCorrect) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>isQuestionFinished = true;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const isFirstTry = currentAttempts === 0;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>if (isFirstTry) {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>totalScore += 5;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>firstTryCorrectCount++;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>liveFirstCorrect.textContent = firstTryCorrectCount;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>totalScore += 3;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>retryCorrectCount++;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>reviewRecords.push({</p>
-<p class="p1"><span class="Apple-converted-space">            </span>status: "retry",</p>
-<p class="p1"><span class="Apple-converted-space">            </span>tag: q.tag,</p>
-<p class="p1"><span class="Apple-converted-space">            </span>question: q.question,</p>
-<p class="p1"><span class="Apple-converted-space">            </span>passage: q.passage,</p>
-<p class="p1"><span class="Apple-converted-space">            </span>passageExtra: q.passageExtra || "",</p>
-<p class="p1"><span class="Apple-converted-space">            </span>myWrongAnswers: [q.options[firstWrongOptionIdx]],</p>
-<p class="p1"><span class="Apple-converted-space">            </span>correctAnswer: q.options[q.answerIndex],</p>
-<p class="p1"><span class="Apple-converted-space">            </span>explanation: q.explanation,</p>
-<p class="p1"><span class="Apple-converted-space">            </span>misconceptionTip: q.misconceptionTip || ""</p>
-<p class="p1"><span class="Apple-converted-space">          </span>});</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>liveScore.textContent = `${totalScore}점`;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hintCard.classList.add("hidden");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// 버튼 비활성화 및 정답 강조</p>
-<p class="p1"><span class="Apple-converted-space">        </span>buttons.forEach((btn, idx) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>btn.disabled = true;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>btn.classList.remove("hover:bg-sky-50", "hover:border-sky-400", "cursor-pointer");</p>
-<p class="p1"><span class="Apple-converted-space">          </span>if (idx === q.answerIndex) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>btn.className = "option-btn flex items-start gap-3 w-full text-left bg-emerald-50 border-2 border-emerald-500 rounded-2xl p-4 sm:p-4.5 text-[16.5px] font-bold text-emerald-900 shadow-sm";</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const badge = btn.querySelector(".opt-badge");</p>
-<p class="p1"><span class="Apple-converted-space">            </span>badge.className = "opt-badge flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-emerald-500 text-white font-bold text-sm sm:text-base flex items-center justify-center mt-0.5";</p>
-<p class="p1"><span class="Apple-converted-space">            </span>badge.textContent = "✓";</p>
-<p class="p1"><span class="Apple-converted-space">          </span>} else if (idx !== firstWrongOptionIdx) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>btn.classList.add("opacity-45");</p>
-<p class="p1"><span class="Apple-converted-space">          </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// 해설 및 오개념 주의 팁 표시</p>
-<p class="p1"><span class="Apple-converted-space">        </span>showFeedbackCard(</p>
-<p class="p1"><span class="Apple-converted-space">          </span>true,</p>
-<p class="p1"><span class="Apple-converted-space">          </span>isFirstTry</p>
-<p class="p1"><span class="Apple-converted-space">            </span>? "⭕ 첫 시도 정답입니다! (+5점)"</p>
-<p class="p1"><span class="Apple-converted-space">            </span>: "⭕ 재도전 성공! 힌트를 보고 정확히 찾아냈어요! (+3점)",</p>
-<p class="p1"><span class="Apple-converted-space">          </span>q.explanation,</p>
-<p class="p1"><span class="Apple-converted-space">          </span>q.misconceptionTip</p>
-<p class="p1"><span class="Apple-converted-space">        </span>);</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>triggerPraise(isFirstTry);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>return;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>// Case 2: 첫 시도 오답 -&gt; 해당 선지 비활성화(X 표시) + 힌트 카드 출력</p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (currentAttempts === 0) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>currentAttempts = 1;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>firstWrongOptionIdx = selectedIdx;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>chosenBtn.disabled = true;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>chosenBtn.className = "option-btn flex items-start gap-3 w-full text-left bg-rose-50 border-2 border-rose-300 rounded-2xl p-4 sm:p-4.5 text-[16.5px] font-medium text-rose-800 opacity-75 cursor-not-allowed";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const badge = chosenBtn.querySelector(".opt-badge");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>badge.className = "opt-badge flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-rose-500 text-white font-bold text-sm sm:text-base flex items-center justify-center mt-0.5";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>badge.textContent = "✕";</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>hintText.textContent = q.hint;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>hintCard.classList.remove("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>return;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>// Case 3: 재도전 오답 (최종 오답 0점) -&gt; 정답 하이라이트 + 해설 공개</p>
-<p class="p1"><span class="Apple-converted-space">      </span>isQuestionFinished = true;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>finalWrongCount++;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>hintCard.classList.add("hidden");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>reviewRecords.push({</p>
-<p class="p1"><span class="Apple-converted-space">        </span>status: "wrong",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>tag: q.tag,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>question: q.question,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passage: q.passage,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>passageExtra: q.passageExtra || "",</p>
-<p class="p1"><span class="Apple-converted-space">        </span>myWrongAnswers: [q.options[firstWrongOptionIdx], q.options[selectedIdx]],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>correctAnswer: q.options[q.answerIndex],</p>
-<p class="p1"><span class="Apple-converted-space">        </span>explanation: q.explanation,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionTip: q.misconceptionTip || ""</p>
-<p class="p1"><span class="Apple-converted-space">      </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>buttons.forEach((btn, idx) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>btn.disabled = true;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>btn.classList.remove("hover:bg-sky-50", "hover:border-sky-400", "cursor-pointer");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>if (idx === q.answerIndex) {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>btn.className = "option-btn flex items-start gap-3 w-full text-left bg-emerald-50 border-2 border-emerald-500 rounded-2xl p-4 sm:p-4.5 text-[16.5px] font-bold text-emerald-900 shadow-sm";</p>
-<p class="p1"><span class="Apple-converted-space">          </span>const badge = btn.querySelector(".opt-badge");</p>
-<p class="p1"><span class="Apple-converted-space">          </span>badge.className = "opt-badge flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-emerald-500 text-white font-bold text-sm sm:text-base flex items-center justify-center mt-0.5";</p>
-<p class="p1"><span class="Apple-converted-space">          </span>badge.textContent = "✓";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>} else if (idx === selectedIdx) {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>btn.className = "option-btn flex items-start gap-3 w-full text-left bg-rose-50 border-2 border-rose-400 rounded-2xl p-4 sm:p-4.5 text-[16.5px] font-semibold text-rose-800";</p>
-<p class="p1"><span class="Apple-converted-space">          </span>const badge = btn.querySelector(".opt-badge");</p>
-<p class="p1"><span class="Apple-converted-space">          </span>badge.className = "opt-badge flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-rose-500 text-white font-bold text-sm sm:text-base flex items-center justify-center mt-0.5";</p>
-<p class="p1"><span class="Apple-converted-space">          </span>badge.textContent = "✕";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>} else if (idx !== firstWrongOptionIdx) {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>btn.classList.add("opacity-45");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">      </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>showFeedbackCard(</p>
-<p class="p1"><span class="Apple-converted-space">        </span>false,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>`❌ 아쉽습니다! 정답은 ${q.answerIndex + 1}번입니다. (0점)`,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>q.explanation,</p>
-<p class="p1"><span class="Apple-converted-space">        </span>q.misconceptionTip</p>
-<p class="p1"><span class="Apple-converted-space">      </span>);</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* 해설 카드 및 '⚠️ 오개념 주의!' 포인트 박스 출력</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function showFeedbackCard(isCorrect, titleText, explanation, misconceptionTip) {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>feedbackCard.classList.remove("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (isCorrect) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>feedbackCard.classList.add("bg-emerald-50", "border-emerald-300");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>feedbackTitle.className = "text-lg sm:text-xl font-extrabold mb-3 flex items-center gap-2 text-emerald-700";</p>
-<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>feedbackCard.classList.add("bg-rose-50", "border-rose-300");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>feedbackTitle.className = "text-lg sm:text-xl font-extrabold mb-3 flex items-center gap-2 text-rose-700";</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>feedbackTitle.textContent = titleText;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>feedbackExplanation.textContent = explanation;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (misconceptionTip &amp;&amp; misconceptionTip.trim()) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionText.textContent = misconceptionTip;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionBox.classList.remove("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>misconceptionBox.classList.add("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* 다음 문항 이동</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function goNext() {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (!isQuestionFinished) return;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (currentIdx &lt; activeQuestions.length - 1) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>currentIdx++;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>renderQuestion();</p>
-<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>showResults();</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* 최종 결과 화면 표시</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function showResults() {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>quizScreen.classList.add("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>resultScreen.classList.remove("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>resultScreen.classList.remove("fade-in");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>void resultScreen.offsetWidth;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>resultScreen.classList.add("fade-in");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>const totalCorrect = firstTryCorrectCount + retryCorrectCount;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>resScore.textContent = `${totalScore}점`;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>resTotalCorrect.textContent = `총 맞힌 개수: ${totalCorrect} / 20개`;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>resFirstCorrect.textContent = `${firstTryCorrectCount} / 20`;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>resRetryCorrect.textContent = `${retryCorrectCount}개`;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>resFinalWrong.textContent = `${finalWrongCount}개`;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>// 재도전 성공 문항이 1개 이상일 때 안내 배너 표시</p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (retryCorrectCount &gt;= 1) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>retryWarningBanner.classList.remove("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>retryWarningBanner.classList.add("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>// 성취도별 타이틀 및 폭죽 연출</p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (firstTryCorrectCount === 20) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>resultIcon.textContent = "👑";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>resultTitle.textContent = "완벽한 만점! 헬레니즘 사상 완전 정복!";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>resultSubtitle.textContent = "20문항 모두 힌트 없이 한 번에 맞혔습니다. 실전 시험도 자신 있게 보세요!";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>launchConfetti();</p>
-<p class="p1"><span class="Apple-converted-space">      </span>} else if (totalScore &gt;= 85) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>resultIcon.textContent = "🏆";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>resultTitle.textContent = "훌륭해요! 핵심 개념과 사료 해석이 탄탄합니다!";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>resultSubtitle.textContent = "아래 복습 노트에서 오개념 주의 팁까지 확인하면 만점에 가까워집니다.";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>launchConfetti();</p>
-<p class="p1"><span class="Apple-converted-space">      </span>} else if (totalScore &gt;= 65) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>resultIcon.textContent = "👏";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>resultTitle.textContent = "잘했어요! 헷갈린 함정 선지만 다잡아 볼까요?";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>resultSubtitle.textContent = "복습 노트를 확인한 뒤 '다시 풀기'로 첫 시도 정답 개수를 높여 보세요.";</p>
-<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>resultIcon.textContent = "💪";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>resultTitle.textContent = "좋은 연습이었어요! 시험 전에 오개념을 미리 잡았네요!";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>resultSubtitle.textContent = "아래 복습 노트의 해설과 오개념 주의 팁을 꼼꼼히 읽고 다시 도전해 보세요.";</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>// 복습 노트 렌더링</p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (reviewRecords.length === 0) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>reviewSection.classList.add("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>reviewSection.classList.remove("hidden");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>setFilterActive("all");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>renderReviewList("all");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>window.scrollTo({ top: 0, behavior: "smooth" });</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* 복습 노트 필터링 및 렌더링</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function renderReviewList(filterType) {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const filtered = reviewRecords.filter((item) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>if (filterType === "all") return true;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>return item.status === filterType;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>reviewList.innerHTML = "";</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (filtered.length === 0) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>reviewList.innerHTML = `</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="text-center py-8 bg-slate-50 rounded-2xl border border-slate-200 text-slate-500 font-semibold"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>해당 조건에 맞는 문항이 없습니다.</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>`;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>return;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>filtered.forEach((item, i) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const isWrong = item.status === "wrong";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const card = document.createElement("article");</p>
-<p class="p1"><span class="Apple-converted-space">        </span>card.className = isWrong</p>
-<p class="p1"><span class="Apple-converted-space">          </span>? "bg-rose-50/60 border-2 border-rose-200 rounded-2xl p-5"</p>
-<p class="p1"><span class="Apple-converted-space">          </span>: "bg-amber-50/60 border-2 border-amber-200 rounded-2xl p-5";</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>const statusBadge = isWrong</p>
-<p class="p1"><span class="Apple-converted-space">          </span>? `&lt;span class="bg-rose-500 text-white text-xs font-extrabold px-2.5 py-0.5 rounded-full"&gt;최종 오답&lt;/span&gt;`</p>
-<p class="p1"><span class="Apple-converted-space">          </span>: `&lt;span class="bg-amber-500 text-white text-xs font-extrabold px-2.5 py-0.5 rounded-full"&gt;재도전 성공&lt;/span&gt;`;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>const passageHtml = item.passage</p>
-<p class="p1"><span class="Apple-converted-space">          </span>? `&lt;div class="bg-[#FDFBF7] border-l-4 border-sky-400 rounded-r-xl p-3.5 text-sm sm:text-[15.5px] text-slate-700 whitespace-pre-line mb-2.5 leading-relaxed"&gt;${escapeHtml(item.passage)}&lt;/div&gt;`</p>
-<p class="p1"><span class="Apple-converted-space">          </span>: "";</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>const extraHtml = item.passageExtra</p>
-<p class="p1"><span class="Apple-converted-space">          </span>? `&lt;div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm sm:text-[15.5px] text-slate-700 whitespace-pre-line mb-2.5 leading-relaxed"&gt;${escapeHtml(item.passageExtra)}&lt;/div&gt;`</p>
-<p class="p1"><span class="Apple-converted-space">          </span>: "";</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>const tipHtml = item.misconceptionTip</p>
-<p class="p1"><span class="Apple-converted-space">          </span>? `&lt;div class="mt-2.5 bg-orange-50 border-l-4 border-rose-500 rounded-r-xl p-3 text-sm sm:text-[15.5px] text-rose-950 leading-relaxed"&gt;&lt;span class="font-extrabold text-rose-600 mr-1"&gt;⚠️ 오개념 주의!&lt;/span&gt;${escapeHtml(item.misconceptionTip)}&lt;/div&gt;`</p>
-<p class="p1"><span class="Apple-converted-space">          </span>: "";</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>card.innerHTML = `</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="flex flex-wrap items-center gap-2 mb-2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>${statusBadge}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="text-xs font-bold text-slate-500 bg-white px-2.5 py-0.5 rounded-full border border-slate-200"&gt;${escapeHtml(item.tag)}&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="font-bold text-slate-800 text-[16.5px] sm:text-[17.5px] mb-2.5 leading-snug"&gt;${i + 1}. ${escapeHtml(item.question)}&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>${passageHtml}</p>
-<p class="p1"><span class="Apple-converted-space">          </span>${extraHtml}</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="space-y-1 text-sm sm:text-[15.5px] mb-3"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-rose-700 font-semibold"&gt;• 내가 고른 답: ${item.myWrongAnswers.map(escapeHtml).join(" → ")}&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="text-emerald-700 font-extrabold"&gt;• 정답: ${escapeHtml(item.correctAnswer)}&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="bg-white/95 rounded-xl p-3.5 border border-slate-200/80 text-sm sm:text-[15.5px] text-slate-700 leading-relaxed"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="font-bold text-sky-700 mr-1"&gt;[핵심 해설]&lt;/span&gt;${escapeHtml(item.explanation)}</p>
-<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">          </span>${tipHtml}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>`;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>reviewList.appendChild(card);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>});</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* HTML 특수문자 이스케이프 (안전한 렌더링)</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function escapeHtml(str) {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>return String(str)</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.replace(/&amp;/g, "&amp;amp;")</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.replace(/&lt;/g, "&amp;lt;")</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.replace(/&gt;/g, "&amp;gt;")</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.replace(/"/g, "&amp;quot;");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>function setFilterActive(type) {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>filterButtons.forEach((btn) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const isActive = btn.dataset.filter === type;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>if (isActive) {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>btn.className = "filter-btn px-4 py-1.5 rounded-full text-sm font-bold bg-slate-800 text-white cursor-pointer transition";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>btn.className = "filter-btn px-4 py-1.5 rounded-full text-sm font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 cursor-pointer transition";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">      </span>});</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>filterButtons.forEach((btn) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>btn.addEventListener("click", () =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const type = btn.dataset.filter;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>setFilterActive(type);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>renderReviewList(type);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>});</p>
-<p class="p1"><span class="Apple-converted-space">    </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* 칭찬 배지 및 폭죽 파티클 애니메이션</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let toastTimer = null;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function triggerPraise(isFirstTry) {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const pool = isFirstTry ? FIRST_TRY_PRAISES : RETRY_PRAISES;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const pick = pool[Math.floor(Math.random() * pool.length)];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>praiseEmoji.textContent = pick.emoji;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>praiseText.textContent = pick.text;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>// 첫 시도 정답(민트-스카이) vs 재도전 성공(앰버-오렌지) 배지 컬러 차별화</p>
-<p class="p1"><span class="Apple-converted-space">      </span>praiseToast.className = isFirstTry</p>
-<p class="p1"><span class="Apple-converted-space">        </span>? "praise-toast flex items-center gap-3 bg-gradient-to-r from-emerald-500 to-sky-500 text-white font-extrabold text-lg sm:text-xl px-7 py-3.5 rounded-full shadow-xl border-4 border-emerald-200"</p>
-<p class="p1"><span class="Apple-converted-space">        </span>: "praise-toast flex items-center gap-3 bg-gradient-to-r from-amber-500 to-orange-500 text-white font-extrabold text-lg sm:text-xl px-7 py-3.5 rounded-full shadow-xl border-4 border-amber-200";</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>void praiseToast.offsetWidth;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>praiseToast.classList.add("show");</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (toastTimer) clearTimeout(toastTimer);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>toastTimer = setTimeout(() =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>praiseToast.classList.remove("show");</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}, 1400);</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>launchConfetti();</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* 순수 Canvas 폭죽 파티클 효과 */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const canvas = document.getElementById("confetti-canvas");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>const ctx = canvas.getContext("2d");</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let particles = [];</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let animFrame = null;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>function resizeCanvas() {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>canvas.width = window.innerWidth;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>canvas.height = window.innerHeight;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>window.addEventListener("resize", resizeCanvas);</p>
-<p class="p1"><span class="Apple-converted-space">    </span>resizeCanvas();</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>function launchConfetti() {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const colors = ["#10B981", "#0EA5E9", "#F59E0B", "#F43F5E", "#8B5CF6", "#38BDF8"];</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const cx = window.innerWidth / 2;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>const cy = window.innerHeight * 0.24;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>for (let i = 0; i &lt; 48; i++) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const angle = (Math.PI * 2 * i) / 48 + (Math.random() - 0.5) * 0.35;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const speed = 4 + Math.random() * 6.5;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>particles.push({</p>
-<p class="p1"><span class="Apple-converted-space">          </span>x: cx,</p>
-<p class="p1"><span class="Apple-converted-space">          </span>y: cy,</p>
-<p class="p1"><span class="Apple-converted-space">          </span>vx: Math.cos(angle) * speed,</p>
-<p class="p1"><span class="Apple-converted-space">          </span>vy: Math.sin(angle) * speed - 2.6,</p>
-<p class="p1"><span class="Apple-converted-space">          </span>size: 6 + Math.random() * 5,</p>
-<p class="p1"><span class="Apple-converted-space">          </span>color: colors[Math.floor(Math.random() * colors.length)],</p>
-<p class="p1"><span class="Apple-converted-space">          </span>alpha: 1,</p>
-<p class="p1"><span class="Apple-converted-space">          </span>rot: Math.random() * 360,</p>
-<p class="p1"><span class="Apple-converted-space">          </span>vRot: (Math.random() - 0.5) * 12</p>
-<p class="p1"><span class="Apple-converted-space">        </span>});</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (!animFrame) updateConfetti();</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>function updateConfetti() {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>ctx.clearRect(0, 0, canvas.width, canvas.height);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>for (let i = particles.length - 1; i &gt;= 0; i--) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const p = particles[i];</p>
-<p class="p1"><span class="Apple-converted-space">        </span>p.x += p.vx;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>p.y += p.vy;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>p.vy += 0.24;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>p.vx *= 0.985;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>p.rot += p.vRot;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>p.alpha -= 0.019;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>if (p.alpha &lt;= 0) {</p>
-<p class="p1"><span class="Apple-converted-space">          </span>particles.splice(i, 1);</p>
-<p class="p1"><span class="Apple-converted-space">          </span>continue;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>ctx.save();</p>
-<p class="p1"><span class="Apple-converted-space">        </span>ctx.globalAlpha = p.alpha;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>ctx.translate(p.x, p.y);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>ctx.rotate((p.rot * Math.PI) / 180);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>ctx.fillStyle = p.color;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>ctx.restore();</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (particles.length &gt; 0) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>animFrame = requestAnimationFrame(updateConfetti);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>animFrame = null;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/**</p>
-<p class="p1"><span class="Apple-converted-space">     </span>* 키보드 단축키 지원 (1~4: 선지 선택, Enter: 다음 문항)</p>
-<p class="p1"><span class="Apple-converted-space">     </span>*/</p>
-<p class="p1"><span class="Apple-converted-space">    </span>window.addEventListener("keydown", (e) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (quizScreen.classList.contains("hidden")) return;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>if (["1", "2", "3", "4"].includes(e.key) &amp;&amp; !isQuestionFinished) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>handleSelect(Number(e.key) - 1);</p>
-<p class="p1"><span class="Apple-converted-space">      </span>} else if (e.key === "Enter" &amp;&amp; isQuestionFinished) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>e.preventDefault();</p>
-<p class="p1"><span class="Apple-converted-space">        </span>goNext();</p>
-<p class="p1"><span class="Apple-converted-space">      </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>/* 이벤트 바인딩 */</p>
-<p class="p1"><span class="Apple-converted-space">    </span>startBtn.addEventListener("click", startQuiz);</p>
-<p class="p1"><span class="Apple-converted-space">    </span>nextBtn.addEventListener("click", goNext);</p>
-<p class="p1"><span class="Apple-converted-space">    </span>retryBtn.addEventListener("click", startQuiz);</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+<body class="flex flex-col items-center justify-center p-4 sm:p-6 lg:p-8 antialiased">
+  <!-- 폭죽 파티클 캔버스 -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- 정답 칭찬/격려 플로팅 배지 -->
+  <div id="praise-toast" class="praise-toast flex items-center gap-3 text-white font-extrabold text-lg sm:text-xl px-7 py-3.5 rounded-full shadow-xl border-4" aria-live="polite">
+    <span id="praise-emoji">🎉</span>
+    <span id="praise-text">정확해요!</span>
+  </div>
+
+  <!-- 메인 앱 컨테이너 (태블릿 가로 1024px 이상 및 노트북·PC 최적화) -->
+  <main class="w-full max-w-[920px] mx-auto relative z-10">
+
+    <!-- 1. 시작 화면 -->
+    <section id="start-screen" class="bg-white rounded-3xl shadow-xl shadow-slate-200/70 border-2 border-amber-100 p-7 sm:p-10 fade-in">
+      <div class="text-center mb-7">
+        <span class="inline-flex items-center gap-2 bg-sky-100 text-sky-700 font-bold text-sm sm:text-base px-4 py-1.5 rounded-full mb-3.5">
+          📘 고2 윤리와 사상 · 시험 대비 심화 형성평가 (v3)
+        </span>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-800 tracking-tight mb-2.5">
+          서양 고대 헬레니즘 사상
+        </h1>
+        <p class="text-base sm:text-lg text-slate-600 font-medium">
+          Ⅲ-02. 진정한 행복은 어떻게 달성할 수 있는가? <span class="text-slate-400 text-sm sm:text-base">(완자 90~97쪽 100% 기반)</span>
+        </p>
+      </div>
+
+      <!-- 핵심 학습 범위 카드 -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+        <div class="bg-emerald-50/75 border-2 border-emerald-200 rounded-2xl p-5">
+          <h2 class="text-lg font-extrabold text-emerald-800 mb-1.5 flex items-center gap-2">
+            <span>🌿</span> 에피쿠로스학파의 쾌락주의
+          </h2>
+          <p class="text-[16px] text-slate-700 leading-relaxed">
+            고통 제거의 소극적 쾌락과 <strong>평정심(ataraxia)</strong>, 욕구의 3유형, 신·운명·원자론적 죽음관, 우정과 은둔·정의의 삶
+          </p>
+        </div>
+        <div class="bg-sky-50/75 border-2 border-sky-200 rounded-2xl p-5">
+          <h2 class="text-lg font-extrabold text-sky-800 mb-1.5 flex items-center gap-2">
+            <span>🏛️</span> 스토아학파의 금욕주의
+          </h2>
+          <p class="text-[16px] text-slate-700 leading-relaxed">
+            정념 해방의 <strong>부동심(apatheia)</strong>, 우주적 이성(logos)과 운명 순응, 세네카·에픽테토스·아우렐리우스·키케로의 세계 시민주의
+          </p>
+        </div>
+      </div>
+
+      <!-- 채점 및 오개념 방지 안내 -->
+      <div class="bg-amber-50/85 border-2 border-amber-200 rounded-2xl p-5 mb-8">
+        <h3 class="text-base sm:text-lg font-extrabold text-amber-900 mb-3 flex items-center gap-2">
+          <span>💡</span> 시험 대비 심화 20문항 · 풀이 및 채점 규칙
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-[15.5px]">
+          <div class="bg-white rounded-xl p-3.5 border border-amber-200/80 flex items-center gap-3">
+            <span class="text-2xl">🎯</span>
+            <div>
+              <div class="font-bold text-emerald-700">첫 시도 정답 5점</div>
+              <div class="text-xs sm:text-sm text-slate-500">실제 시험 실력 핵심 지표</div>
+            </div>
+          </div>
+          <div class="bg-white rounded-xl p-3.5 border border-amber-200/80 flex items-center gap-3">
+            <span class="text-2xl">🔍</span>
+            <div>
+              <div class="font-bold text-amber-700">재도전 성공 3점</div>
+              <div class="text-xs sm:text-sm text-slate-500">1차 오답 시 맞춤 힌트 제공</div>
+            </div>
+          </div>
+          <div class="bg-white rounded-xl p-3.5 border border-amber-200/80 flex items-center gap-3">
+            <span class="text-2xl">⚠️</span>
+            <div>
+              <div class="font-bold text-rose-600">오개념 주의 팁</div>
+              <div class="text-xs sm:text-sm text-slate-500">함정 포인트 집중 교정</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <button id="start-btn" type="button" class="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-sky-500 to-emerald-500 hover:from-sky-600 hover:to-emerald-600 text-white font-extrabold text-xl px-12 py-4 rounded-full shadow-lg shadow-sky-200/80 transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer">
+          <span>퀴즈 시작하기</span>
+          <span>➔</span>
+        </button>
+        <p class="mt-3 text-sm text-slate-400 font-medium">
+          매번 20문항과 4개 선지 순서가 새로 섞입니다 · 단축키: 숫자 <kbd class="px-1.5 py-0.5 bg-slate-100 rounded border border-slate-300 text-slate-600">1</kbd>~<kbd class="px-1.5 py-0.5 bg-slate-100 rounded border border-slate-300 text-slate-600">4</kbd> 선택, <kbd class="px-1.5 py-0.5 bg-slate-100 rounded border border-slate-300 text-slate-600">Enter</kbd> 다음 문항
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. 퀴즈 진행 화면 -->
+    <section id="quiz-screen" class="bg-white rounded-3xl shadow-xl shadow-slate-200/70 border-2 border-slate-100 p-6 sm:p-8 hidden">
+      <!-- 상단 진행 막대 & 실시간 현황 -->
+      <div class="mb-6">
+        <div class="flex flex-wrap items-center justify-between gap-2.5 mb-2.5">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span id="progress-text" class="text-lg font-extrabold text-sky-700">1 / 20 문항</span>
+            <span id="topic-badge" class="bg-sky-50 text-sky-700 border border-sky-200 text-sm font-bold px-3.5 py-1 rounded-full">
+              주제 태그
+            </span>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 px-3.5 py-1 rounded-full">
+              <span class="text-xs sm:text-sm font-bold text-emerald-800">⭐ 첫 시도 정답</span>
+              <span id="live-first-correct" class="text-base font-extrabold text-emerald-600">0</span>
+            </div>
+            <div class="flex items-center gap-1.5 bg-amber-50 border border-amber-200 px-3.5 py-1 rounded-full">
+              <span class="text-xs sm:text-sm font-bold text-amber-800">점수</span>
+              <span id="live-score" class="text-base font-extrabold text-amber-600">0점</span>
+            </div>
+          </div>
+        </div>
+        <div class="w-full h-3.5 bg-slate-100 rounded-full overflow-hidden shadow-inner" role="progressbar" aria-valuemin="1" aria-valuemax="20" aria-valuenow="1">
+          <div id="progress-bar" class="h-full bg-gradient-to-r from-sky-400 via-sky-500 to-emerald-400 rounded-full transition-all duration-500" style="width: 5%;"></div>
+        </div>
+      </div>
+
+      <!-- 문항 영역 -->
+      <div id="question-area" class="fade-in">
+        <div class="flex items-start gap-3 mb-4">
+          <span id="q-number" class="flex-shrink-0 bg-sky-500 text-white font-extrabold text-sm sm:text-base px-3 py-1 rounded-xl mt-0.5 shadow-sm">Q1</span>
+          <h2 id="question-text" class="text-[20px] sm:text-[21px] font-bold text-slate-800 leading-[1.55]">
+            문항이 여기에 표시됩니다.
+          </h2>
+        </div>
+
+        <!-- 사료 / 제시문 박스 -->
+        <div id="passage-wrapper" class="hidden space-y-3 mb-5">
+          <div id="passage-box" class="bg-[#FDFBF7] border-l-4 border-sky-500 border-y border-r border-slate-200 rounded-r-2xl p-4 sm:p-5 text-[16.5px] sm:text-[17px] text-slate-700 leading-[1.65] whitespace-pre-line"></div>
+          <div id="passage-extra-box" class="hidden bg-slate-50 border-2 border-slate-200 rounded-2xl p-4 sm:p-5 text-[16.5px] sm:text-[17px] text-slate-700 leading-[1.65] whitespace-pre-line"></div>
+        </div>
+
+        <!-- 4지선다 선지 그리드 -->
+        <div id="options-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-3.5"></div>
+      </div>
+
+      <!-- 1차 오답 시 맞춤 힌트 카드 -->
+      <div id="hint-card" class="hidden mt-5 bg-amber-50 border-2 border-amber-300 rounded-2xl p-5 fade-in" aria-live="polite">
+        <div class="flex items-start gap-3">
+          <span class="text-2xl flex-shrink-0 mt-0.5">💡</span>
+          <div>
+            <div class="font-extrabold text-amber-900 text-lg mb-1 flex flex-wrap items-center gap-2">
+              <span>한 번 더 생각해 볼까요? (힌트)</span>
+              <span class="text-xs sm:text-sm font-bold bg-amber-200/90 text-amber-900 px-2.5 py-0.5 rounded-full">재도전 1회 · 성공 시 3점</span>
+            </div>
+            <p id="hint-text" class="text-[16.5px] text-amber-950 leading-[1.65]"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 최종 판정 & 해설 카드 -->
+      <div id="feedback-card" class="hidden mt-5 rounded-2xl p-5 sm:p-6 border-2 fade-in" aria-live="polite">
+        <div id="feedback-title" class="text-lg sm:text-xl font-extrabold mb-3 flex items-center gap-2"></div>
+        <div class="bg-white/90 rounded-xl p-4 border border-slate-200/80 text-[16.5px] text-slate-800 leading-[1.65] mb-3">
+          <span class="font-extrabold text-sky-700 mr-1.5">[핵심 해설]</span>
+          <span id="feedback-explanation"></span>
+        </div>
+        <div id="misconception-box" class="hidden bg-amber-50/95 border border-amber-300 rounded-xl p-4 text-[15.5px] text-amber-950 leading-[1.6]">
+          <span class="font-extrabold text-amber-800 mr-1.5">⚠️ 오개념 주의!</span>
+          <span id="misconception-text"></span>
+        </div>
+        <div class="mt-4 flex justify-end">
+          <button id="next-btn" type="button" class="inline-flex items-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-base sm:text-lg px-7 py-3 rounded-full shadow-md transition-all duration-150 cursor-pointer">
+            <span id="next-btn-label">다음 문항으로</span>
+            <span>➔</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 최종 결과 화면 -->
+    <section id="result-screen" class="bg-white rounded-3xl shadow-xl shadow-slate-200/70 border-2 border-emerald-100 p-7 sm:p-10 hidden fade-in">
+      <div class="text-center mb-6">
+        <div id="result-emoji" class="text-5xl mb-2">🏆</div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-800 mb-1.5">형성평가 완료!</h2>
+        <p id="result-comment" class="text-base sm:text-lg text-slate-600 font-medium"></p>
+      </div>
+
+      <!-- 핵심 성적 카드 (총점 + 첫 시도 정답 개수 강조) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
+        <div class="bg-gradient-to-br from-sky-50 to-indigo-50 border-2 border-sky-200 rounded-2xl p-6 text-center">
+          <div class="text-sm font-bold text-sky-700 mb-1">최종 환산 점수 (100점 만점)</div>
+          <div class="flex items-baseline justify-center gap-1">
+            <span id="final-score" class="text-5xl font-extrabold text-sky-600">0</span>
+            <span class="text-xl font-bold text-slate-500">점</span>
+          </div>
+          <div id="final-total-correct" class="mt-2 text-sm font-bold text-slate-600">총 맞힌 개수: 0 / 20문항</div>
+        </div>
+        <div class="bg-gradient-to-br from-emerald-50 to-teal-50 border-2 border-emerald-300 rounded-2xl p-6 text-center relative">
+          <span class="inline-block bg-emerald-600 text-white text-xs font-extrabold px-2.5 py-0.5 rounded-full mb-1.5">⭐ 실제 실력 핵심 지표</span>
+          <div class="text-sm font-bold text-emerald-800">힌트 없이 첫 시도에 맞힌 문항</div>
+          <div class="flex items-baseline justify-center gap-1 mt-0.5">
+            <span id="final-first-correct" class="text-5xl font-extrabold text-emerald-600">0</span>
+            <span class="text-xl font-bold text-slate-500">/ 20</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 세부 분포 배지 -->
+      <div class="grid grid-cols-3 gap-3 mb-5 text-center">
+        <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3">
+          <div class="text-xs sm:text-sm font-bold text-emerald-700">첫 시도 정답 (5점)</div>
+          <div id="stat-first" class="text-xl sm:text-2xl font-extrabold text-emerald-600">0개</div>
+        </div>
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-3">
+          <div class="text-xs sm:text-sm font-bold text-amber-700">재도전 성공 (3점)</div>
+          <div id="stat-retry" class="text-xl sm:text-2xl font-extrabold text-amber-600">0개</div>
+        </div>
+        <div class="bg-rose-50 border border-rose-200 rounded-xl p-3">
+          <div class="text-xs sm:text-sm font-bold text-rose-700">최종 오답 (0점)</div>
+          <div id="stat-wrong" class="text-xl sm:text-2xl font-extrabold text-rose-600">0개</div>
+        </div>
+      </div>
+
+      <!-- 재도전 문항 복습 안내 배너 -->
+      <div id="retry-warning-banner" class="hidden mb-6 bg-amber-50 border-2 border-amber-200 rounded-2xl p-4 text-[15.5px] text-amber-950 flex items-start gap-3">
+        <span class="text-xl flex-shrink-0">📌</span>
+        <div>
+          <strong class="text-amber-900">실전 시험 점검 안내:</strong> 힌트를 보고 맞힌 <strong>재도전 성공 문항</strong>은 실제 시험에서 헷갈릴 가능성이 높습니다. 아래 복습 노트에서 <strong>최종 오답</strong>과 함께 꼭 다시 확인해 보세요!
+        </div>
+      </div>
+
+      <!-- 복습 노트 섹션 -->
+      <div id="review-section" class="mb-8">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-3.5">
+          <h3 class="text-lg sm:text-xl font-extrabold text-slate-800 flex items-center gap-2">
+            <span>📝</span> 오답 &amp; 재도전 복습 노트
+          </h3>
+          <div class="flex flex-wrap gap-2" id="review-filters">
+            <button type="button" data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-full text-sm font-bold border transition cursor-pointer bg-slate-800 text-white border-slate-800">전체 보기</button>
+            <button type="button" data-filter="wrong" class="filter-btn px-3.5 py-1.5 rounded-full text-sm font-bold border transition cursor-pointer bg-white text-rose-600 border-rose-200 hover:bg-rose-50">최종 오답만</button>
+            <button type="button" data-filter="retry" class="filter-btn px-3.5 py-1.5 rounded-full text-sm font-bold border transition cursor-pointer bg-white text-amber-700 border-amber-200 hover:bg-amber-50">재도전 성공만</button>
+          </div>
+        </div>
+        <div id="review-list" class="space-y-4 max-h-[460px] overflow-y-auto pr-1 custom-scroll"></div>
+      </div>
+
+      <!-- 다시 풀기 버튼 -->
+      <div class="text-center">
+        <button id="retry-btn" type="button" class="inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-sky-500 to-emerald-500 hover:from-sky-600 hover:to-emerald-600 text-white font-extrabold text-lg sm:text-xl px-10 py-4 rounded-full shadow-lg shadow-sky-200/80 transition-all duration-200 hover:-translate-y-0.5 cursor-pointer">
+          <span>🔄</span>
+          <span>다시 풀기 (문항·선지 새로 섞기)</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // =========================================================================
+    // 완자 윤리와 사상 90~97쪽 100% 범위 기반 심화 20문항 데이터
+    // =========================================================================
+    const QUIZ_DATA = [
+      {
+        id: 1,
+        tag: "헬레니즘 시대 배경",
+        question: "고대 그리스 폴리스 시대와 비교한 헬레니즘 시대의 특징으로 가장 적절한 것은?",
+        passage: "고대 그리스인들은 도시 국가인 폴리스(polis)의 시민으로 살아가며 활발한 직접 정치 참여를 통해 공동체적 행복을 추구하였다. 그러나 알렉산드로스 대왕 사망 이후 헬레니즘 시대가 도래하면서 사람들의 삶의 방식과 관심사에 큰 변화가 나타났다.",
+        options: [
+          "폴리스가 해체되고 거대 제국이 형성되면서 사람들은 제국의 신민으로서 개인의 내적 행복에 관심을 가지게 되었다.",
+          "도시 국가 시민의 정치적 권리가 확장되어 민주주의와 시민 간의 유대감이 더욱 강화되었다.",
+          "전쟁이 종식되고 정치적 안정이 지속되면서 감각적 쾌락과 사치를 추구하는 문화가 지배적이 되었다.",
+          "적극적인 정치 참여를 통해서만 개인의 행복과 자아실현을 달성할 수 있다는 인식이 확산되었다."
+        ],
+        answerIndex: 0,
+        hint: "폴리스가 해체된 뒤 사람들이 '시민'이 아니라 무엇으로 살아가게 되었는지 떠올려 보세요.",
+        explanation: "헬레니즘 시대에는 폴리스가 해체되고 거대 제국이 형성되어 시민 정체성이 붕괴되었으며, 끊임없는 전쟁과 정치적 불안 속에서 제국의 신민(臣民)이 된 사람들은 개인의 내적 행복과 평온한 삶에 관심을 가지게 되었습니다.",
+        misconceptionTip: "헬레니즘 시대는 폴리스의 직접 민주주의와 정치 참여가 강화된 시기가 아니라, 반대로 폴리스 붕괴와 정치적 불안이 심화된 시기입니다."
+      },
+      {
+        id: 2,
+        tag: "에피쿠로스학파 · 소극적 쾌락",
+        question: "다음 사료를 주장한 사상가가 부정의 대답을 할 질문으로 가장 적절한 것은?",
+        passage: "“쾌락이 우리의 목표이자 목적이라고 말할 때, 이는 우리를 제대로 알지 못하거나 악의적으로 해석하는 사람들이 떠올리는 방탕한 쾌락이나 단순한 향유의 즐거움을 뜻하는 것이 아니다. 이는 몸에 고통이 없고 마음에 괴로움이 없는 상태를 의미한다.”",
+        options: [
+          "욕구의 성격과 무관하게 최대한 많은 욕구를 충족하는 것이 바람직한가?",
+          "쾌락은 유일한 선이고 고통은 유일한 악인가?",
+          "고통의 제거를 통해 얻는 소극적 쾌락이 진정한 행복인가?",
+          "자연적이고 필수적인 욕구만을 절제하며 충족하는 검소한 삶을 살아야 하는가?"
+        ],
+        answerIndex: 0,
+        hint: "제시문의 사상가(에피쿠로스)가 강조한 쾌락은 '욕구 충족(적극적 쾌락)'인지 '고통 제거(소극적 쾌락)'인지 구분해 보세요.",
+        explanation: "에피쿠로스는 쾌락을 선, 고통을 악으로 보았지만, 모든 욕구를 무분별하게 충족하는 방탕한 쾌락을 거부하고 고통이 제거된 상태(평정심)를 진정한 쾌락으로 보았습니다.",
+        misconceptionTip: "에피쿠로스를 '쾌락주의자'라고 해서 최대한 많은 욕구를 충족하라고 주장했다고 오해하기 쉽습니다. 그는 오히려 불필요한 욕구를 절제하는 검소한 삶을 강조했습니다."
+      },
+      {
+        id: 3,
+        tag: "키레네학파 vs 에피쿠로스학파",
+        question: "다음 대화에서 을이 갑의 입장을 비판하며 언급한 '쾌락의 역설'의 의미로 가장 적절한 것은?",
+        passage: "갑: 인간이 확실하게 경험할 수 있는 것은 오직 지금 이 순간의 강렬하고 직접적인 감각적 쾌락뿐이므로, 현재의 쾌락을 최대한으로 실현해야 합니다.\n을: 충족되지 않더라도 우리를 고통으로 이끌지 않는 욕구는 필수적인 것이 아닙니다. 당신의 관점은 '쾌락의 역설'을 간과하여 내린 결론입니다.",
+        options: [
+          "쾌락을 직접적으로 추구할수록 오히려 고통과 불안이 증가하여 참된 쾌락을 얻기 어려워질 수 있다.",
+          "감각적 쾌락은 정신적 쾌락보다 강렬할수록 더 높은 도덕적 가치를 지닌다.",
+          "더 큰 쾌락을 얻기 위해서는 현재의 큰 고통을 반드시 감수해야 한다.",
+          "미래의 불확실한 쾌락을 위해 현재의 자연적·필수적 욕구마저 완전히 포기해야 한다."
+        ],
+        answerIndex: 0,
+        hint: "갑은 키레네학파, 을은 에피쿠로스학파입니다. 쾌락에 적응할수록 더 강한 자극을 원하게 되는 현상을 떠올려 보세요.",
+        explanation: "에피쿠로스학파는 키레네학파처럼 강렬한 감각적 쾌락을 직접 추구할수록 더 강한 자극이 필요해지고 오히려 고통과 불안이 커져 참된 쾌락을 방해받는다는 '쾌락의 역설'을 지적합니다.",
+        misconceptionTip: "키레네학파(육체적·감각적·순간적 쾌락 최대화)와 에피쿠로스학파(고통과 불안이 없는 소극적 쾌락)를 반드시 구분해야 합니다."
+      },
+      {
+        id: 4,
+        tag: "에피쿠로스학파 · 욕구의 유형",
+        question: "에피쿠로스가 구분한 세 가지 욕구 유형에 대한 설명으로 옳지 않은 것은?",
+        options: [
+          "식욕과 수면욕은 자연적이지만 필수적이지 않은 욕구이므로 절제하여 제거해야 한다.",
+          "성욕은 자연적이지만 필수적이지 않은 욕구에 해당한다.",
+          "명예욕, 사치, 부에 대한 욕구는 비자연적이고 비필수적인 욕구이다.",
+          "필수적이지 않은 욕구는 충족하지 않아도 고통이 없으며, 추구할수록 오히려 고통이 커진다."
+        ],
+        answerIndex: 0,
+        hint: "교재 90쪽의 욕구 분류표를 떠올려 보세요. 식욕과 수면욕은 '자연적'이면서 동시에 어떤 욕구인가요?",
+        explanation: "에피쿠로스의 분류에 따르면 식욕·수면욕은 '자연적이고 필수적인 욕구'로서 적절히 절제하여 충족해야 합니다. 성욕은 '자연적이나 비필수적', 명예욕은 '비자연적·비필수적' 욕구입니다.",
+        misconceptionTip: "에피쿠로스는 육체적 욕구 전체를 부정한 것이 아닙니다. 식욕·수면욕 같은 자연적이고 필수적인 욕구는 적절히 충족해야 몸의 고통에서 벗어날 수 있습니다."
+      },
+      {
+        id: 5,
+        tag: "에피쿠로스학파 · 신·운명·죽음관",
+        question: "에피쿠로스의 입장으로 옳은 것만을 <보기>에서 모두 고른 것은?",
+        passage: "“우리는 살아 있는 동안 죽음을 경험할 수 없고, 죽는 순간에는 더 이상 존재하지 않으므로 죽음은 우리에게 아무것도 아니다.”",
+        passageExtra: "<보기>\nㄱ. 신은 완전한 행복을 누리는 존재로서 인간의 일에 관여하지 않는다.\nㄴ. 인간의 운명은 정해져 있지 않으므로 두려워할 필요가 없다.\nㄷ. 죽음에 대한 올바른 인식은 인간이 삶을 두려워하며 살게 한다.\nㄹ. 인간은 죽는 순간 영혼이 해체되고 고통을 느끼는 감각도 없어진다.",
+        options: [
+          "ㄱ, ㄴ, ㄹ",
+          "ㄱ, ㄷ",
+          "ㄴ, ㄷ, ㄹ",
+          "ㄱ, ㄴ, ㄷ, ㄹ"
+        ],
+        answerIndex: 0,
+        hint: "죽음에 대해 올바르게 인식하면 삶을 두려워하게 될까요, 아니면 두려움에서 벗어나게 될까요?",
+        explanation: "에피쿠로스에 따르면 신은 완전한 존재라 인간사에 관여하지 않고, 운명은 정해져 있지 않으며, 죽음은 감각과 영혼의 소멸이므로 두려워할 필요가 없습니다. 죽음에 대한 올바른 인식은 두려움을 없애고 현재의 삶을 즐겁게 살게 해 줍니다(ㄷ 오답).",
+        misconceptionTip: "에피쿠로스는 신의 존재 자체를 부정한 무신론자가 아니라, '신은 존재하지만 완전하여 인간사에 관여하지 않으므로 심판을 두려워할 필요가 없다'고 보았습니다."
+      },
+      {
+        id: 6,
+        tag: "에피쿠로스학파 · 원자론적 죽음관",
+        question: "다음 사료를 주장한 사상가의 죽음관에 대한 평가로 가장 적절한 것은?",
+        passage: "“우주에는 원자와 공간만이 존재하며, 인간 역시 원자의 결합으로 이루어진 존재이므로, 죽음은 이러한 결합이 해체되는 과정에 불과하다. 따라서 죽음 이후에는 감각이나 의식이 존재하지 않는다.”",
+        options: [
+          "죽음에 대한 공포는 사물과 자연에 대한 이성적 인식이라고 볼 수 없다.",
+          "죽음은 감각이 소멸하여 고통이 없으므로 가장 큰 선(善)에 해당한다.",
+          "태어나지 않는 것이 낫거나 태어난 이상 빨리 죽는 것이 행복에 이르는 길이다.",
+          "인간은 죽은 뒤 영혼이 분리되어 사후 세계에서 신의 심판을 받게 된다."
+        ],
+        answerIndex: 0,
+        hint: "고통이 없는 상태가 곧 죽음이라고 해서, 죽음을 '선(쾌락)'이라고 부를 수 있을까요?",
+        explanation: "에피쿠로스는 죽음이 원자의 해체이자 감각의 소멸이므로 죽음에 대한 두려움은 잘못된 생각(비이성적 인식)에서 비롯된 것이라고 보았습니다.",
+        misconceptionTip: "죽음은 고통(악)이 없는 상태이지만, 감각 자체가 없으므로 쾌락(선)을 느낄 수도 없습니다. 따라서 '죽음은 선이다'라는 선지는 대표적인 시험 함정입니다!"
+      },
+      {
+        id: 7,
+        tag: "에피쿠로스학파 · 은둔·우정·정의",
+        question: "평정심(ataraxia)에 이르기 위한 에피쿠로스의 삶의 태도로 옳지 않은 것은?",
+        options: [
+          "모든 타인과의 인간관계를 단절하고 홀로 고립되어 살아야 한다.",
+          "정치적 야망을 통해 명예를 추구하는 정치적 활동은 가급적 피해야 한다.",
+          "친구들과 우정을 나누며 소박하고 평화로운 은둔의 삶을 추구해야 한다.",
+          "다른 사람에게 해를 끼치지 않고 정의를 지키며 살아야 한다."
+        ],
+        answerIndex: 0,
+        hint: "에피쿠로스가 피하라고 한 것은 '정치 활동'이지 '친구와의 우정'이 아닙니다.",
+        explanation: "에피쿠로스는 좌절과 다툼을 낳는 정치적 활동을 피하고 은둔할 것을 권했지만, 친구들과 우정을 나누고 타인에게 해를 끼치지 않는 정의로운 삶을 평정심의 핵심 방법으로 강조했습니다.",
+        misconceptionTip: "'은둔하는 삶'을 '타인과 완전히 단절된 고립'으로 오해하지 마세요. 에피쿠로스에게 친구와의 우정과 정의로운 삶은 매우 중요합니다."
+      },
+      {
+        id: 8,
+        tag: "에피쿠로스학파 · 자족과 평정심",
+        question: "다음 글에 나타난 에피쿠로스의 이상적 상태(아타락시아)에 대한 설명으로 옳은 것만을 <보기>에서 고른 것은?",
+        passage: "“우리는 자족을 큰 선으로 여긴다. 이는 단순히 적게 누리려는 것이 아니라, 많은 것을 가지지 못하더라도 적은 것으로 만족하기 위함이다. 사치를 적게 필요로 할수록 더 큰 쾌락을 느낄 수 있다.”",
+        passageExtra: "<보기>\nㄱ. 명예와 부를 적극적으로 추구해야 궁극적으로 이를 수 있는 상태이다.\nㄴ. 불필요한 욕망을 줄이며 절제하는 검소한 삶을 통해 도달할 수 있다.\nㄷ. 이성과 지혜를 활용하여 자연과 사물에 대한 잘못된 인식에서 벗어나야 한다.\nㄹ. 몸의 고통과 마음의 불안이 모두 없는 평온한 상태이다.",
+        options: [
+          "ㄴ, ㄷ, ㄹ",
+          "ㄱ, ㄴ",
+          "ㄱ, ㄷ, ㄹ",
+          "ㄴ, ㄹ"
+        ],
+        answerIndex: 0,
+        hint: "명예와 부는 에피쿠로스가 말하는 '공허한(비자연적·비필수적) 욕망'에 해당합니다.",
+        explanation: "평정심(아타락시아)은 불필요한 욕망(명예·부·사치)을 절제하고, 이성으로 신·죽음·자연에 대한 잘못된 생각에서 벗어날 때 도달하는 몸과 마음의 고통이 없는 상태입니다.",
+        misconceptionTip: "에피쿠로스의 '자족'은 억지로 궁핍하게 살라는 뜻이 아니라, 사치가 없어도 적은 것으로 만족할 수 있는 마음의 평온함을 뜻합니다."
+      },
+      {
+        id: 9,
+        tag: "스토아학파 · 금욕주의와 부동심",
+        question: "제논이 창시한 스토아학파의 핵심 입장에 대한 설명으로 옳지 않은 것은?",
+        options: [
+          "자연과 운명에 순응하는 삶을 통해 몸과 마음의 고통이 없는 평정심(ataraxia)을 추구한다.",
+          "우주의 모든 것은 이성(logos)의 법칙에 따라 움직이므로 자연의 질서에 따라 살아야 한다.",
+          "정념의 속박에서 벗어나 어떤 외부 사건에도 동요하지 않는 초연한 상태인 부동심(apatheia)을 추구한다.",
+          "자연과 이성에 따라 자신의 의무를 다한다면 그 결과에 상관없이 행복할 수 있다."
+        ],
+        answerIndex: 0,
+        hint: "스토아학파가 추구하는 이상적 마음 상태의 정확한 용어를 확인해 보세요.",
+        explanation: "평정심(ataraxia)은 에피쿠로스학파가 추구하는 이상적 상태이며, 스토아학파는 정념에서 해방되어 어떤 상황에도 동요하지 않는 부동심(apatheia)을 추구합니다.",
+        misconceptionTip: "교재 91쪽 핵심 문장 점검에도 나오듯, '평정심(에피쿠로스학파)'과 '부동심(스토아학파)'을 바꿔 치기하는 함정에 꼭 주의하세요!"
+      },
+      {
+        id: 10,
+        tag: "스토아학파 · 정념의 의미",
+        question: "교사의 질문에 옳게 답변한 학생만을 <보기>에서 모두 고른 것은?",
+        passage: "교사: 스토아학파에서는 '정념(情念)'을 어떻게 바라보고 있나요?",
+        passageExtra: "<학생 답변>\n갑: 이성의 통제에서 벗어난 강한 감정이나 충동으로 간주합니다.\n을: 지나친 기쁨 같은 긍정적인 감정은 정념에 속하지 않는다고 봅니다.\n병: 부동심에 이르기 위해서는 정념의 속박에서 해방되어야 한다고 봅니다.\n정: 부자연스럽고 비이성적인 영혼 안의 움직임이라고 받아들입니다.",
+        options: [
+          "갑, 병, 정",
+          "갑, 을",
+          "을, 병",
+          "갑, 을, 병"
+        ],
+        answerIndex: 0,
+        hint: "분노·두려움·슬픔뿐 아니라 '지나친 기쁨'도 이성의 통제를 벗어났다면 정념에 해당할까요?",
+        explanation: "스토아학파는 분노·두려움·슬픔 같은 부정적 감정뿐만 아니라, 이성의 통제를 벗어난 '지나친 기쁨' 같은 긍정적 감정도 모두 정념으로 보았습니다(을 오답).",
+        misconceptionTip: "스토아학파는 '이성의 통제를 벗어난 지나친 기쁨'은 정념으로 경계하지만, 자식에 대한 부모의 사랑이나 인류애 같은 자연적이고 좋은 감정까지 부정하지는 않습니다."
+      },
+      {
+        id: 11,
+        tag: "스토아학파 · 자연적 감정 vs 정념",
+        question: "스토아학파의 정념과 감정에 대한 설명으로 옳지 않은 것은?",
+        options: [
+          "자식에 대한 부모의 사랑은 자연적인 정념이 아니므로 완전히 배제해야 한다.",
+          "이성의 통제를 벗어나 인간의 마음을 흔드는 강한 감정이나 욕구를 정념이라고 한다.",
+          "인간은 욕망과 감정의 지배에서 벗어나 어떤 정념에도 초연하게 대처하려 노력해야 한다.",
+          "인류에 대한 사랑과 같은 좋은 감정까지 무조건 부정하지는 않았다."
+        ],
+        answerIndex: 0,
+        hint: "교재 90쪽과 92쪽 7번 문항에서 스토아학파가 '자식에 대한 사랑'을 어떻게 보았는지 떠올려 보세요.",
+        explanation: "스토아학파는 어떤 정념에도 초연하게 대처할 것을 강조했지만, 자식에 대한 부모의 사랑이나 인류에 대한 사랑 같은 자연적이고 좋은 감정까지 부정하지는 않았습니다.",
+        misconceptionTip: "스토아학파의 부동심을 '모든 감정을 없애는 무감정 상태'로 단순화해 이해하면 안 됩니다. 핵심은 이성을 무력화하는 정념의 지배에서 벗어나는 것입니다."
+      },
+      {
+        id: 12,
+        tag: "에픽테토스 · 통제 가능한 것",
+        question: "다음 사료를 주장한 사상가의 입장으로 옳지 않은 것은?",
+        passage: "“사람들을 불안하게 만드는 것은 사건 자체가 아니라, 그 사건에 대한 그들의 생각이다. 세상에서 일어나는 일이 자신이 바라는 대로 이루어지기를 기대하기보다, 실제로 일어나는 일을 있는 그대로 받아들이는 것이 바람직하다.”",
+        options: [
+          "인간은 외부 사건을 자신의 뜻대로 통제하고 변화시켜 행복에 이를 수 있다.",
+          "인간은 자신이 통제할 수 있는 내면과 통제할 수 없는 외적 조건을 구분해야 한다.",
+          "자신이 통제할 수 없는 일은 필연적 운명으로 받아들이고 순응해야 한다.",
+          "행복은 외부에서 일어나는 사건 자체가 아니라 그것을 받아들이는 자신의 태도에 달려 있다."
+        ],
+        answerIndex: 0,
+        hint: "에픽테토스는 외부 사건을 내 뜻대로 바꾸라고 했나요, 아니면 내 생각과 의지를 통제하라고 했나요?",
+        explanation: "스토아학파의 에픽테토스는 외적 사건은 인간이 통제할 수 없는 운명이므로 있는 그대로 수용하고, 자신이 통제할 수 있는 내면의 판단과 의지에 집중할 때 행복에 이를 수 있다고 보았습니다.",
+        misconceptionTip: "에픽테토스의 '운명 순응'은 아무것도 안 하는 체념이 아니라, 통제 불가능한 외부 조건에 흔들리지 않고 내면의 의지와 도덕적 의무를 지키는 주체적 태도입니다."
+      },
+      {
+        id: 13,
+        tag: "에픽테토스 · 사례 적용",
+        question: "다음 사상가의 입장에서 <문제 상황> 속 A에게 제시할 조언으로 가장 적절한 것은?",
+        passage: "“절름발이인 것은 다리에 대해서는 장애가 되지만, 의지에 대해서는 장애가 되지 않는다. 이처럼 어떤 외적인 조건이 방해가 될 수는 있어도, 그것이 곧 자기 자신에게 방해가 되는 것은 아니다.”",
+        passageExtra: "<문제 상황>\nA는 갑작스러운 폭설로 인해 오랫동안 준비해 온 토론 대회가 취소되었다는 통보를 받고, 깊은 좌절감과 분노에 빠져 있다.",
+        options: [
+          "대회가 취소된 상황은 자신이 통제할 수 없는 자연의 흐름임을 깨닫고 담담히 수용하세요.",
+          "분노라는 정념을 동력으로 삼아 현실의 외부 조건에 끝까지 저항하세요.",
+          "폭설이라는 외부 환경을 자신의 바람대로 변화시켜 행복을 쟁취하세요.",
+          "마음의 평화를 깨뜨리는 분노를 더 강렬한 다른 감각적 쾌락으로 덮어 버리세요."
+        ],
+        answerIndex: 0,
+        hint: "갑작스러운 폭설과 대회 취소는 A가 통제할 수 있는 일인가요, 없는 일인가요?",
+        explanation: "에픽테토스는 외부 사건을 인간의 힘으로 바꿀 수 없는 자연의 필연적 질서로 보고, 이에 분노하기보다 이성적으로 수용하여 내면의 평온(부동심)을 유지할 것을 강조합니다.",
+        misconceptionTip: "외부 사건 자체가 아니라 그 사건에 대한 자신의 판단이 좌절과 분노를 만든다는 점이 에픽테토스 사상의 핵심입니다."
+      },
+      {
+        id: 14,
+        tag: "세네카 · 분노와 이성적 처벌",
+        question: "다음 글을 주장한 스토아학파 사상가 세네카의 입장으로 가장 적절한 것은?",
+        passage: "“인간은 타인의 이익을 위해 스스로 희생할 준비가 되어 있지만, 분노는 타인을 끌어내려 위험에 빠뜨리려는 성향을 지닌다. 한 번 분노에 휩쓸리면 건전한 상태로 되돌아가기 어렵고, 정념에 권한을 허용하는 순간 이성은 무력해지기 때문이다.”",
+        options: [
+          "분노는 인간의 이성적 판단력을 흐리게 하므로 처음부터 그 싹을 잘라 억제하는 것이 바람직하다.",
+          "분노는 자연의 이성적 질서에 부합하는 자연스러운 이성의 발현이다.",
+          "타인의 잘못을 바로잡기 위한 처벌은 분노의 감정에 따라 즉각적으로 이루어져야 효과적이다.",
+          "강한 감정일수록 도덕적 판단과 타인의 교정에 더 큰 도움을 준다."
+        ],
+        answerIndex: 0,
+        hint: "세네카가 「분노에 관하여」에서 처벌을 행할 때 무엇에 따라야 교정에 효과적이라고 보았는지 확인해 보세요.",
+        explanation: "세네카는 분노를 자연의 이성적 질서에 어긋나는 비이성적 정념으로 보고, 분노의 자극을 미리 차단하며 타인의 잘못을 바로잡는 처벌 역시 분노가 아닌 이성적 판단에 따라야 한다고 강조했습니다.",
+        misconceptionTip: "세네카는 '정당한 분노'라도 허용하면 결국 이성이 무력해진다고 보아, 분노 자체를 처음부터 경계하고 억제해야 한다고 주장했습니다."
+      },
+      {
+        id: 15,
+        tag: "아우렐리우스 · 우주적 이성과 운명",
+        question: "다음 사료를 주장한 사상가(아우렐리우스)의 입장으로 가장 적절한 것은?",
+        passage: "“지적 능력이 모든 인간에게 공통된 것이라면, 인간을 이성적 존재로 만드는 이성도 공통된 것입니다. 또한 우주의 질서를 의미하는 이성의 법칙이 인간에게 맞지 않게 일어날 수 없으므로 자신의 운명에 불만을 가질 이유가 없습니다.”",
+        options: [
+          "인간은 공통의 이성을 지닌 평등한 존재로서, 자연의 질서를 이해하고 그에 맞게 행동해야 한다.",
+          "인간은 공통적으로 이성을 지니지만 신분과 민족에 따라 본질적으로 평등하다고 볼 수는 없다.",
+          "인간은 자연의 질서와 무관하게 자신의 욕망에 따라 사회적 역할을 거부할 수 있다.",
+          "인간의 행위는 이성적 의무의 이행 여부가 아니라 행위가 만든 쾌락의 결과에 따라 평가되어야 한다."
+        ],
+        answerIndex: 0,
+        hint: "모든 인간이 동일한 이성을 공유한다는 사실이 인간의 평등 및 자연 질서와 어떻게 연결되는지 생각해 보세요.",
+        explanation: "스토아학파의 아우렐리우스는 모든 인간이 공통의 이성(로고스)을 지닌 평등한 존재이며, 우주 전체가 이성적 질서에 따라 움직이므로 자신에게 일어나는 운명을 수용하고 이성에 맞게 살아야 한다고 보았습니다.",
+        misconceptionTip: "스토아학파는 행위의 결과(쾌락·이익)가 아니라, 자연과 이성에 따라 자신의 의무를 다하는 것 자체에서 행복이 온다고 봅니다."
+      },
+      {
+        id: 16,
+        tag: "키케로 · 세계 시민주의와 자연법",
+        question: "다음 사료를 주장한 사상가(키케로)와 에피쿠로스의 입장을 비교한 것으로 옳은 것만을 <보기>에서 모두 고른 것은?",
+        passage: "갑(에피쿠로스): 정치적 야망을 통해 명예를 추구하는 삶은 좌절과 다툼, 분노를 낳을 뿐이다. 친구들과 평화로운 삶을 추구하는 것이 바람직하다.\n을(키케로): 개인의 이익과 공동의 이익은 동일하게 추구되어야 하며, 공동선은 자연의 질서에 부합한다. 모든 인간은 타인을 해치지 말라는 자연법에 구속된다.",
+        passageExtra: "<보기>\nㄱ. 갑은 평정심에 이르기 위해 정치적 활동을 가급적 회피하는 것이 좋다고 본다.\nㄴ. 을은 모든 인간이 세계 시민임을 자각하고 인류의 공동선을 실현할 의무를 다해야 한다고 본다.\nㄷ. 을은 공동선보다 자신과 가까운 사람들의 사적 이익을 최우선으로 고려해야 한다고 본다.\nㄹ. 갑과 을은 모두 마음의 불안에서 벗어난 평온한 삶을 추구한다.",
+        options: [
+          "ㄱ, ㄴ, ㄹ",
+          "ㄱ, ㄷ",
+          "ㄴ, ㄷ, ㄹ",
+          "ㄱ, ㄴ, ㄷ, ㄹ"
+        ],
+        answerIndex: 0,
+        hint: "키케로는 '개인의 이익과 공동의 이익'을 어떻게 추구해야 한다고 말했나요?",
+        explanation: "에피쿠로스는 정치 참여를 피하고 은둔하며 우정을 나누는 삶을, 스토아학파의 키케로는 세계 시민으로서 자연법에 따라 인류 공동선을 실현하는 삶을 강조했습니다. 두 학파 모두 마음의 불안이 없는 평온한 삶을 추구합니다(ㄷ 오답).",
+        misconceptionTip: "에피쿠로스학파와 스토아학파는 정치 참여에 대해서는 상반된 입장을 보이지만, 둘 다 '혼란한 시대에 개인의 내면적 평온과 행복을 추구한다'는 공통점이 있습니다."
+      },
+      {
+        id: 17,
+        tag: "두 학파 비교 · 이성의 의미",
+        question: "에피쿠로스학파(갑)와 스토아학파(을)의 공통점과 차이점에 대한 설명으로 가장 적절한 것은?",
+        passage: "갑: 쾌락은 방탕한 즐거움이 아니라, 몸에 고통이 없고 마음에 괴로움이 없는 상태를 의미한다.\n을: 감정의 동요를 억제하고 상황을 담담히 수용할 때, 인간은 흔들림 없는 마음의 상태에 이를 수 있다.",
+        options: [
+          "갑과 을은 모두 행복한 삶을 위해 이성에 따르는 올바른 사고가 필요하다고 보지만, 이성을 바라보는 의미에는 차이가 있다.",
+          "갑과 을은 모두 죽음 이후의 고통을 피하기 위해 어떠한 욕망에도 휘둘리지 않아야 한다고 본다.",
+          "갑은 을과 달리 우주 만물의 생성과 변화를 이끄는 보편적 법칙으로서의 이성(logos)을 강조한다.",
+          "을은 갑과 달리 욕망을 적극적으로 충족하면서 얻을 수 있는 적극적 쾌락을 추구한다."
+        ],
+        answerIndex: 0,
+        hint: "두 학파 모두 '이성'을 중시하지만, 에피쿠로스의 이성과 스토아학파의 이성(logos)이 같은 의미인지 떠올려 보세요.",
+        explanation: "두 학파 모두 이성을 중시합니다. 다만 에피쿠로스학파는 욕구를 분별하고 신·죽음·자연을 올바르게 이해하기 위해 이성이 필요하다고 본 반면, 스토아학파는 모든 존재의 원리이자 우주를 이끄는 법칙으로서의 이성(logos)을 강조했습니다.",
+        misconceptionTip: "두 학파의 공통점으로 '이성 중시'가 자주 출제되지만, 각 학파가 말하는 이성의 구체적인 역할과 의미가 다르다는 점을 반드시 구분해야 합니다!"
+      },
+      {
+        id: 18,
+        tag: "에피쿠로스 vs 에픽테토스 · 연극의 비유",
+        question: "다음 고대 서양 사상가 갑, 을의 입장으로 가장 적절한 것은?",
+        passage: "갑: 인간은 원자의 결합으로 이루어진 존재이므로, 죽음은 이러한 결합이 해체되는 과정에 불과하다. 따라서 사라짐 자체에 대해 두려워할 이유가 없다.\n을: 인간은 연출가가 만든 연극의 배우와 같다. 거지나 말 없는 사람과 같은 어떤 역할이 주어지더라도 그것을 충실히 수행하는 것이 자신의 몫이다. 다만 어떤 역할을 맡게 될지는 외부의 조건에 의해 결정된다.",
+        options: [
+          "을은 인간이 외적 조건을 스스로 선택할 수는 없지만, 자신의 이성적 판단과 태도는 올바르게 통제할 수 있다고 본다.",
+          "을은 인간이 자신의 역할을 선택할 수 없으므로 어떠한 이성적 판단도 내릴 수 없다고 본다.",
+          "을은 인간의 고통이나 불행의 크기가 마주하는 외부 사건 그 자체에 의해 결정된다고 본다.",
+          "갑과 을은 모두 궁극적인 행복을 얻기 위해 자연의 질서를 이겨 내는 노력을 해야 한다고 본다."
+        ],
+        answerIndex: 0,
+        hint: "을(에픽테토스)의 연극 비유에서 배우가 바꿀 수 없는 것(배역)과 충실히 해야 하는 것(연기·태도)을 구분해 보세요.",
+        explanation: "에픽테토스는 배우가 자신의 배역(외적 조건)을 고를 수는 없지만 주어진 역할을 충실히 수행하듯, 외적 조건은 운명으로 받아들이되 자신의 이성적 판단과 태도를 통제해야 한다고 보았습니다.",
+        misconceptionTip: "두 학파 모두 자연의 질서를 '이겨 내거나 극복'하는 것이 아니라, 자연에 대한 올바른 이해(에피쿠로스) 또는 자연의 질서에 대한 순응(스토아)을 강조합니다."
+      },
+      {
+        id: 19,
+        tag: "아리스토텔레스 vs 에픽테토스 · 감정과 절제",
+        question: "다음 고대 서양 사상가 갑(아리스토텔레스)이 을(에픽테토스)에게 제기할 수 있는 비판으로 가장 적절한 것은?",
+        passage: "갑: 절제는 품성적 덕으로서 지나침과 부족에 의해 훼손되며, 중용을 통해 유지된다. 절제 있는 사람은 올바른 이성이 규정하는 바에 따라 즐거움을 적절히 추구하는 사람이다.\n을: 세상에서 일어나는 일이 자신이 바라는 대로 이루어지기를 기대하기보다, 실제로 일어나는 일을 있는 그대로 받아들이는 것이 바람직하다. 우리는 신과 인간에게 공통된 이성에 따라 행위할 때 두려움이나 해로움에서 벗어날 수 있다.",
+        options: [
+          "이성에 따른 삶에서도 상황에 따라 두려움과 같은 감정이 적절히 필요할 수 있음을 간과한다.",
+          "개인의 참된 행복은 이성에 따르는 삶을 통해 실현될 수 있음을 간과한다.",
+          "인간은 공동체에 소속된 구성원으로서 공공의 이익을 위해 노력해야 함을 간과한다.",
+          "진정한 선이란 다른 공간이 아닌 현실 세계에서 실현되어야 함을 간과한다."
+        ],
+        answerIndex: 0,
+        hint: "아리스토텔레스의 '중용'은 감정을 완전히 제거하는 것인가요, 적절히 조절하는 것인가요?",
+        explanation: "아리스토텔레스는 덕이 감정을 완전히 제거하는 것이 아니라 이성에 따라 감정을 적절하게 조절하는 것(중용)이라고 보았습니다. 따라서 온갖 욕망과 감정의 속박에서 벗어나려는 에픽테토스에게 상황에 따라 두려움 같은 감정이 필요할 수 있다고 비판할 수 있습니다.",
+        misconceptionTip: "아리스토텔레스와 스토아학파 모두 '이성에 따른 삶'과 '공동체의 공익'을 중시합니다. 결정적 차이는 감정을 '중용으로 조절(아리스토텔레스)'할지, '정념에서 해방(스토아)'될지에 있습니다."
+      },
+      {
+        id: 20,
+        tag: "헬레니즘 사상 종합 · 정치와 공동체",
+        question: "에피쿠로스학파와 스토아학파의 정치 활동 및 공동체에 대한 입장을 올바르게 비교한 것은?",
+        passage: "“인간은 더 큰 공동체인 세계의 시민이다. 손과 발, 눈과 손이 서로 해치지 않듯이 각 부분은 서로를 존중함으로써 전체의 이익에 기여한다. 인간은 공동체를 위해 태어난 존재이며, 공동체의 안녕은 구성원 간의 배려와 존중을 통해서만 실현된다.”",
+        options: [
+          "제시문의 스토아학파는 자연법에 따라 공동선을 실현하는 정치 참여를 중시한 반면, 에피쿠로스학파는 정치 활동을 피하고 친구들과 우정을 나누며 은둔하는 삶을 강조했다.",
+          "제시문의 에피쿠로스학파는 모든 인간이 세계 시민임을 자각하고 적극적인 정치 활동에 참여해야 한다고 보았다.",
+          "제시문의 스토아학파는 정치적 혼란을 피하기 위해 공적 의무를 내려놓고 작은 공동체로 은둔할 것을 권했다.",
+          "두 학파는 모두 민족과 국가의 경계를 넘어 인류 공동선에 기여하는 정치 참여를 행복의 필수 조건으로 보았다."
+        ],
+        answerIndex: 0,
+        hint: "손과 발의 비유로 '세계의 시민'과 '공동체의 안녕'을 강조한 학파가 어느 쪽인지 먼저 판별하세요.",
+        explanation: "제시문은 세계 시민주의를 강조하는 스토아학파의 입장입니다. 스토아학파는 보편적 자연법에 따라 공동선을 실현하는 공적 의무와 정치 참여를 중시한 반면, 에피쿠로스학파는 정치 활동을 피하고 우정을 나누며 은둔하는 삶을 강조했습니다.",
+        misconceptionTip: "두 학파의 정치관 대비(에피쿠로스: 정치 회피·은둔과 우정 vs 스토아: 세계 시민주의·공적 의무와 정치 참여)는 서술형과 객관식 모두 최다 빈출 포인트입니다."
+      }
+    ];
+
+    const PRAISE_FIRST = [
+      { emoji: "🎉", text: "정확해요! 완벽한 이해예요!" },
+      { emoji: "🌟", text: "단번에 정답! 훌륭합니다!" },
+      { emoji: "👏", text: "함정에 안 속았네요! 최고예요!" },
+      { emoji: "🔥", text: "1등급 실력! 아주 정확해요!" }
+    ];
+    const PRAISE_RETRY = [
+      { emoji: "💡", text: "힌트를 잘 활용했어요! 정답!" },
+      { emoji: "✨", text: "끝까지 고민해서 맞혔어요!" },
+      { emoji: "👍", text: "좋아요! 다시 생각하니 정확하네요!" }
+    ];
+
+    // 상태 변수
+    let shuffledQuestions = [];
+    let currentIndex = 0;
+    let totalScore = 0;
+    let firstTryCorrectCount = 0;
+    let retryCorrectCount = 0;
+    let wrongCount = 0;
+    let attemptState = 0; // 0: 첫 시도 전, 1: 1차 오답(재도전 대기), 2: 문항 종료
+    let firstSelectedOptText = null;
+    let resultsLog = []; // { q, status: 'first'|'retry'|'wrong', firstChoice, finalChoice, correctText }
+    let currentFilter = 'all';
+
+    // DOM 요소
+    const startScreen = document.getElementById('start-screen');
+    const quizScreen = document.getElementById('quiz-screen');
+    const resultScreen = document.getElementById('result-screen');
+    const startBtn = document.getElementById('start-btn');
+    const retryBtn = document.getElementById('retry-btn');
+    const nextBtn = document.getElementById('next-btn');
+    const nextBtnLabel = document.getElementById('next-btn-label');
+
+    const progressText = document.getElementById('progress-text');
+    const progressBar = document.getElementById('progress-bar');
+    const topicBadge = document.getElementById('topic-badge');
+    const liveFirstCorrect = document.getElementById('live-first-correct');
+    const liveScore = document.getElementById('live-score');
+
+    const questionArea = document.getElementById('question-area');
+    const qNumber = document.getElementById('q-number');
+    const questionText = document.getElementById('question-text');
+    const passageWrapper = document.getElementById('passage-wrapper');
+    const passageBox = document.getElementById('passage-box');
+    const passageExtraBox = document.getElementById('passage-extra-box');
+    const optionsGrid = document.getElementById('options-grid');
+
+    const hintCard = document.getElementById('hint-card');
+    const hintText = document.getElementById('hint-text');
+    const feedbackCard = document.getElementById('feedback-card');
+    const feedbackTitle = document.getElementById('feedback-title');
+    const feedbackExplanation = document.getElementById('feedback-explanation');
+    const misconceptionBox = document.getElementById('misconception-box');
+    const misconceptionText = document.getElementById('misconception-text');
+
+    const praiseToast = document.getElementById('praise-toast');
+    const praiseEmoji = document.getElementById('praise-emoji');
+    const praiseText = document.getElementById('praise-text');
+
+    // Fisher-Yates 셔플
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    // 퀴즈 초기화 및 시작
+    function startQuiz() {
+      shuffledQuestions = shuffleArray(QUIZ_DATA).map(q => {
+        const optsWithFlag = q.options.map((text, idx) => ({
+          text,
+          isCorrect: idx === q.answerIndex
+        }));
+        return {
+          ...q,
+          shuffledOptions: shuffleArray(optsWithFlag)
+        };
+      });
+
+      currentIndex = 0;
+      totalScore = 0;
+      firstTryCorrectCount = 0;
+      retryCorrectCount = 0;
+      wrongCount = 0;
+      resultsLog = [];
+      currentFilter = 'all';
+
+      liveFirstCorrect.textContent = '0';
+      liveScore.textContent = '0점';
+
+      startScreen.classList.add('hidden');
+      resultScreen.classList.add('hidden');
+      quizScreen.classList.remove('hidden');
+
+      renderQuestion();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // 문항 렌더링
+    function renderQuestion() {
+      attemptState = 0;
+      firstSelectedOptText = null;
+
+      const q = shuffledQuestions[currentIndex];
+      const num = currentIndex + 1;
+
+      progressText.textContent = `${num} / ${shuffledQuestions.length} 문항`;
+      topicBadge.textContent = q.tag;
+      progressBar.style.width = `${(num / shuffledQuestions.length) * 100}%`;
+      progressBar.parentElement.setAttribute('aria-valuenow', num);
+
+      qNumber.textContent = `Q${num}`;
+      questionText.textContent = q.question;
+
+      // 제시문 / <보기> 처리
+      if (q.passage) {
+        passageWrapper.classList.remove('hidden');
+        passageBox.textContent = q.passage;
+        if (q.passageExtra) {
+          passageExtraBox.classList.remove('hidden');
+          passageExtraBox.textContent = q.passageExtra;
+        } else {
+          passageExtraBox.classList.add('hidden');
+        }
+      } else {
+        passageWrapper.classList.add('hidden');
+      }
+
+      // 카드 초기화
+      hintCard.classList.add('hidden');
+      feedbackCard.classList.add('hidden');
+
+      // 애니메이션 재트리거
+      questionArea.classList.remove('fade-in');
+      void questionArea.offsetWidth;
+      questionArea.classList.add('fade-in');
+
+      // 선지 버튼 생성
+      optionsGrid.innerHTML = '';
+      q.shuffledOptions.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.dataset.index = idx;
+        btn.className =
+          'option-btn w-full text-left bg-white hover:bg-sky-50/70 border-2 border-slate-200 hover:border-sky-400 rounded-2xl p-4 sm:p-5 transition-all duration-150 flex items-start gap-3.5 shadow-sm cursor-pointer';
+        btn.innerHTML = `
+          <span class="opt-num flex-shrink-0 w-8 h-8 rounded-full bg-slate-100 text-slate-700 font-extrabold text-sm flex items-center justify-center mt-0.5 transition-colors">${idx + 1}</span>
+          <span class="text-[16.5px] text-slate-800 font-medium leading-[1.55]">${opt.text}</span>
+        `;
+        btn.addEventListener('click', () => handleSelectOption(idx, btn));
+        optionsGrid.appendChild(btn);
+      });
+    }
+
+    // 선지 선택 처리
+    function handleSelectOption(idx, btn) {
+      if (attemptState === 2 || btn.disabled) return;
+
+      const q = shuffledQuestions[currentIndex];
+      const chosen = q.shuffledOptions[idx];
+      const correctText = q.shuffledOptions.find(o => o.isCorrect).text;
+
+      if (chosen.isCorrect) {
+        // 정답 처리
+        const isFirst = attemptState === 0;
+        attemptState = 2;
+
+        if (isFirst) {
+          totalScore += 5;
+          firstTryCorrectCount += 1;
+          liveFirstCorrect.textContent = firstTryCorrectCount;
+          resultsLog.push({
+            q,
+            status: 'first',
+            firstChoice: chosen.text,
+            finalChoice: chosen.text,
+            correctText
+          });
+          showPraise(true);
+          fireConfetti(65);
+        } else {
+          totalScore += 3;
+          retryCorrectCount += 1;
+          resultsLog.push({
+            q,
+            status: 'retry',
+            firstChoice: firstSelectedOptText,
+            finalChoice: chosen.text,
+            correctText
+          });
+          showPraise(false);
+          fireConfetti(35);
+        }
+
+        liveScore.textContent = `${totalScore}점`;
+        lockOptions(idx, true);
+        showFinalFeedback(isFirst ? 'first' : 'retry', q);
+
+      } else {
+        // 오답 처리
+        if (attemptState === 0) {
+          // 1차 오답 -> 힌트 제공 & 재도전 기회
+          attemptState = 1;
+          firstSelectedOptText = chosen.text;
+
+          btn.disabled = true;
+          btn.classList.remove('hover:bg-sky-50/70', 'hover:border-sky-400', 'cursor-pointer', 'border-slate-200');
+          btn.classList.add('bg-rose-50/70', 'border-rose-300', 'opacity-65', 'cursor-not-allowed');
+          const numBadge = btn.querySelector('.opt-num');
+          numBadge.classList.remove('bg-slate-100', 'text-slate-700');
+          numBadge.classList.add('bg-rose-500', 'text-white');
+          numBadge.textContent = '✕';
+
+          hintText.textContent = q.hint;
+          hintCard.classList.remove('hidden');
+          hintCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+        } else {
+          // 2차 오답 -> 최종 오답 처리
+          attemptState = 2;
+          wrongCount += 1;
+          resultsLog.push({
+            q,
+            status: 'wrong',
+            firstChoice: firstSelectedOptText,
+            finalChoice: chosen.text,
+            correctText
+          });
+
+          lockOptions(idx, false);
+          showFinalFeedback('wrong', q);
+        }
+      }
+    }
+
+    // 문항 종료 시 버튼 상태 고정 및 정답 강조
+    function lockOptions(selectedIdx, wasCorrect) {
+      const q = shuffledQuestions[currentIndex];
+      const buttons = optionsGrid.querySelectorAll('.option-btn');
+      buttons.forEach((b, i) => {
+        b.disabled = true;
+        b.classList.remove('hover:bg-sky-50/70', 'hover:border-sky-400', 'cursor-pointer');
+        const numBadge = b.querySelector('.opt-num');
+
+        if (q.shuffledOptions[i].isCorrect) {
+          b.classList.remove('border-slate-200', 'bg-white', 'opacity-65');
+          b.classList.add('bg-emerald-50', 'border-emerald-500', 'ring-2', 'ring-emerald-200');
+          numBadge.classList.remove('bg-slate-100', 'text-slate-700');
+          numBadge.classList.add('bg-emerald-500', 'text-white');
+          numBadge.textContent = '✓';
+        } else if (i === selectedIdx && !wasCorrect) {
+          b.classList.remove('border-slate-200', 'bg-white');
+          b.classList.add('bg-rose-50', 'border-rose-400');
+          numBadge.classList.remove('bg-slate-100', 'text-slate-700');
+          numBadge.classList.add('bg-rose-500', 'text-white');
+          numBadge.textContent = '✕';
+        } else if (!b.classList.contains('border-rose-300')) {
+          b.classList.add('opacity-55');
+        }
+      });
+    }
+
+    // 최종 해설 카드 표시
+    function showFinalFeedback(status, q) {
+      hintCard.classList.add('hidden');
+      feedbackCard.classList.remove(
+        'hidden',
+        'bg-emerald-50/75', 'border-emerald-300',
+        'bg-amber-50/75', 'border-amber-300',
+        'bg-rose-50/75', 'border-rose-300'
+      );
+
+      if (status === 'first') {
+        feedbackCard.classList.add('bg-emerald-50/75', 'border-emerald-300');
+        feedbackTitle.innerHTML = `<span class="text-emerald-600">✅ 정답입니다! (+5점 · 첫 시도 정답)</span>`;
+      } else if (status === 'retry') {
+        feedbackCard.classList.add('bg-amber-50/75', 'border-amber-300');
+        feedbackTitle.innerHTML = `<span class="text-amber-700">✨ 재도전 성공! (+3점 · 복습 노트에서 꼭 다시 확인하세요)</span>`;
+      } else {
+        feedbackCard.classList.add('bg-rose-50/75', 'border-rose-300');
+        feedbackTitle.innerHTML = `<span class="text-rose-600">❌ 아쉽습니다! (0점 · 정답을 확인하고 개념을 정리해 보세요)</span>`;
+      }
+
+      feedbackExplanation.textContent = q.explanation;
+
+      if (q.misconceptionTip) {
+        misconceptionText.textContent = q.misconceptionTip;
+        misconceptionBox.classList.remove('hidden');
+      } else {
+        misconceptionBox.classList.add('hidden');
+      }
+
+      nextBtnLabel.textContent =
+        currentIndex === shuffledQuestions.length - 1 ? '최종 결과 보기' : '다음 문항으로';
+
+      feedbackCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    // 다음 문항 또는 결과 화면 이동
+    function goNext() {
+      if (attemptState !== 2) return;
+      if (currentIndex < shuffledQuestions.length - 1) {
+        currentIndex += 1;
+        renderQuestion();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        showResults();
+      }
+    }
+
+    // 최종 결과 화면 표시
+    function showResults() {
+      quizScreen.classList.add('hidden');
+      resultScreen.classList.remove('hidden');
+
+      const totalCorrect = firstTryCorrectCount + retryCorrectCount;
+      document.getElementById('final-score').textContent = totalScore;
+      document.getElementById('final-total-correct').textContent = `총 맞힌 개수: ${totalCorrect} / ${shuffledQuestions.length}문항`;
+      document.getElementById('final-first-correct').textContent = firstTryCorrectCount;
+      document.getElementById('stat-first').textContent = `${firstTryCorrectCount}개`;
+      document.getElementById('stat-retry').textContent = `${retryCorrectCount}개`;
+      document.getElementById('stat-wrong').textContent = `${wrongCount}개`;
+
+      const emojiEl = document.getElementById('result-emoji');
+      const commentEl = document.getElementById('result-comment');
+      if (firstTryCorrectCount >= 18) {
+        emojiEl.textContent = '🏆';
+        commentEl.textContent = '완벽에 가까운 1등급 실력입니다! 시험에서도 흔들림 없이 고득점을 받을 수 있어요.';
+        fireConfetti(100);
+      } else if (firstTryCorrectCount >= 14) {
+        emojiEl.textContent = '🌟';
+        commentEl.textContent = '핵심 개념을 탄탄하게 이해하고 있어요! 헷갈렸던 문항의 오개념 팁만 정리하면 완벽합니다.';
+        fireConfetti(60);
+      } else if (firstTryCorrectCount >= 10) {
+        emojiEl.textContent = '📘';
+        commentEl.textContent = '기본 개념은 잡혔지만 함정 선지에서 흔들렸어요. 복습 노트를 확인한 뒤 다시 풀어 보세요!';
+      } else {
+        emojiEl.textContent = '💪';
+        commentEl.textContent = '괜찮아요! 완자 90~97쪽 핵심 개념과 아래 오답 노트를 꼼꼼히 읽고 다시 도전해 봅시다.';
+      }
+
+      const retryBanner = document.getElementById('retry-warning-banner');
+      if (retryCorrectCount > 0) {
+        retryBanner.classList.remove('hidden');
+      } else {
+        retryBanner.classList.add('hidden');
+      }
+
+      // 복습 노트 필터 초기화 및 렌더링
+      setFilter('all');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setFilter(filter) {
+      currentFilter = filter;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        const f = btn.dataset.filter;
+        btn.className = 'filter-btn px-3.5 py-1.5 rounded-full text-sm font-bold border transition cursor-pointer ';
+        if (f === filter) {
+          if (f === 'all') btn.className += 'bg-slate-800 text-white border-slate-800';
+          if (f === 'wrong') btn.className += 'bg-rose-600 text-white border-rose-600';
+          if (f === 'retry') btn.className += 'bg-amber-600 text-white border-amber-600';
+        } else {
+          if (f === 'all') btn.className += 'bg-white text-slate-700 border-slate-300 hover:bg-slate-50';
+          if (f === 'wrong') btn.className += 'bg-white text-rose-600 border-rose-200 hover:bg-rose-50';
+          if (f === 'retry') btn.className += 'bg-white text-amber-700 border-amber-200 hover:bg-amber-50';
+        }
+      });
+      renderReviewList();
+    }
+
+    function renderReviewList() {
+      const reviewList = document.getElementById('review-list');
+      const items = resultsLog.filter(item => {
+        if (currentFilter === 'wrong') return item.status === 'wrong';
+        if (currentFilter === 'retry') return item.status === 'retry';
+        return item.status !== 'first';
+      });
+
+      if (items.length === 0) {
+        if (resultsLog.every(r => r.status === 'first')) {
+          reviewList.innerHTML = `
+            <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-6 text-center text-emerald-800 font-bold">
+              🎉 20문항 모두 첫 시도에 완벽하게 맞혔습니다! 복습할 오답 문항이 없어요.
+            </div>
+          `;
+        } else {
+          reviewList.innerHTML = `
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center text-slate-500 font-medium">
+              해당 조건에 맞는 문항이 없습니다.
+            </div>
+          `;
+        }
+        return;
+      }
+
+      reviewList.innerHTML = items.map(item => {
+        const isWrong = item.status === 'wrong';
+        const badgeHtml = isWrong
+          ? `<span class="bg-rose-100 text-rose-700 text-xs font-extrabold px-2.5 py-1 rounded-full">최종 오답 (0점)</span>`
+          : `<span class="bg-amber-100 text-amber-800 text-xs font-extrabold px-2.5 py-1 rounded-full">재도전 성공 (3점)</span>`;
+        const borderClass = isWrong ? 'border-rose-200 bg-rose-50/35' : 'border-amber-200 bg-amber-50/35';
+
+        return `
+          <div class="rounded-2xl border-2 ${borderClass} p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-bold text-sky-700 bg-sky-50 border border-sky-200 px-2.5 py-0.5 rounded-full">${item.q.tag}</span>
+              ${badgeHtml}
+            </div>
+            <p class="font-bold text-slate-800 text-[16.5px] mb-2.5">${item.q.question}</p>
+            <div class="text-sm space-y-1.5 mb-3">
+              <div class="text-rose-600"><strong>• 첫 시도 선택:</strong> ${item.firstChoice}</div>
+              ${isWrong ? `<div class="text-rose-700"><strong>• 최종 선택:</strong> ${item.finalChoice}</div>` : ''}
+              <div class="text-emerald-700"><strong>• 정답:</strong> ${item.correctText}</div>
+            </div>
+            <div class="bg-white rounded-xl p-3.5 border border-slate-200 text-sm text-slate-700 leading-relaxed mb-2">
+              <strong class="text-sky-700">[해설]</strong> ${item.q.explanation}
+            </div>
+            ${item.q.misconceptionTip ? `
+              <div class="bg-amber-50 rounded-xl p-3 border border-amber-200 text-sm text-amber-950 leading-relaxed">
+                <strong class="text-amber-800">⚠️ 오개념 주의!</strong> ${item.q.misconceptionTip}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 칭찬 플로팅 배지 애니메이션
+    let praiseTimer = null;
+    function showPraise(isFirst) {
+      const pool = isFirst ? PRAISE_FIRST : PRAISE_RETRY;
+      const picked = pool[Math.floor(Math.random() * pool.length)];
+      praiseEmoji.textContent = picked.emoji;
+      praiseText.textContent = picked.text;
+
+      praiseToast.classList.remove(
+        'show',
+        'bg-emerald-500', 'border-emerald-200',
+        'bg-amber-500', 'border-amber-200'
+      );
+      if (isFirst) {
+        praiseToast.classList.add('bg-emerald-500', 'border-emerald-200');
+      } else {
+        praiseToast.classList.add('bg-amber-500', 'border-amber-200');
+      }
+      void praiseToast.offsetWidth;
+      praiseToast.classList.add('show');
+
+      clearTimeout(praiseTimer);
+      praiseTimer = setTimeout(() => {
+        praiseToast.classList.remove('show');
+      }, 1400);
+    }
+
+    // 순수 Canvas 폭죽 파티클 애니메이션
+    const canvas = document.getElementById('confetti-canvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+    let animId = null;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function fireConfetti(count = 55) {
+      const colors = ['#0ea5e9', '#10b981', '#f59e0b', '#f43f5e', '#8b5cf6', '#ec4899'];
+      const cx = canvas.width / 2;
+      const cy = canvas.height * 0.28;
+      for (let i = 0; i < count; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = 3 + Math.random() * 8;
+        particles.push({
+          x: cx,
+          y: cy,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 3.5,
+          size: 5 + Math.random() * 6,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          alpha: 1,
+          rotation: Math.random() * 360,
+          rotSpeed: (Math.random() - 0.5) * 12
+        });
+      }
+      if (!animId) animateConfetti();
+    }
+
+    function animateConfetti() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.22;
+        p.alpha -= 0.014;
+        p.rotation += p.rotSpeed;
+
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, p.alpha);
+        ctx.translate(p.x, p.y);
+        ctx.rotate((p.rotation * Math.PI) / 180);
+        ctx.fillStyle = p.color;
+        ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+        ctx.restore();
+      });
+      particles = particles.filter(p => p.alpha > 0);
+      if (particles.length > 0) {
+        animId = requestAnimationFrame(animateConfetti);
+      } else {
+        animId = null;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+    }
+
+    // 이벤트 리스너
+    startBtn.addEventListener('click', startQuiz);
+    retryBtn.addEventListener('click', startQuiz);
+    nextBtn.addEventListener('click', goNext);
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => setFilter(btn.dataset.filter));
+    });
+
+    // 키보드 단축키 (1~4 선지 선택, Enter 다음 문항)
+    document.addEventListener('keydown', (e) => {
+      if (quizScreen.classList.contains('hidden')) return;
+      if (['1', '2', '3', '4'].includes(e.key) && attemptState < 2) {
+        const idx = parseInt(e.key, 10) - 1;
+        const btn = optionsGrid.querySelectorAll('.option-btn')[idx];
+        if (btn && !btn.disabled) btn.click();
+      } else if (e.key === 'Enter' && attemptState === 2) {
+        e.preventDefault();
+        goNext();
+      }
+    });
+  </script>
 </body>
 </html>
